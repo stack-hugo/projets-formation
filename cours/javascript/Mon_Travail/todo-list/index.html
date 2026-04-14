@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📝 Ma TODO List</h1>
+
+        <!-- Formulaire d'ajout / modification -->
+        <form id="todo-form">
+            <input type="hidden" id="todo-id">
+            <div class="form-group">
+                <label for="todo-title">Titre *</label>
+                <input type="text" id="todo-title" placeholder="Titre de la tâche">
+            </div>
+            <div class="form-group">
+                <label for="todo-description">Description</label>
+                <textarea id="todo-description" placeholder="Description de la tâche"></textarea>
+            </div>
+            <div class="form-group">
+                <label for="todo-date">Date</label>
+                <input type="date" id="todo-date">
+            </div>
+            <div class="form-buttons">
+                <button type="submit" id="btn-submit">Ajouter</button>
+                <button type="button" id="btn-cancel" class="hidden">Annuler</button>
+            </div>
+        </form>
+
+        <!-- Barre de recherche -->
+        <div class="search-sort-bar">
+            <input type="text" id="search-input" placeholder="🔍 Rechercher une tâche...">
+            <button id="btn-sort-alpha">🔤 Tri A-Z</button>
+            <button id="btn-sort-date">📅 Tri par date</button>
+        </div>
+
+        <!-- Liste des tâches -->
+        <ul id="todo-list"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

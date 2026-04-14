@@ -1,0 +1,7 @@
+Défaite - Mot : APPLICATION - Erreurs : 6
+Défaite - Mot : secret - Erreurs : 6
+Défaite - Mot : satisfont - Erreurs : 6
+Défaite - Mot : étirer - Erreurs : 6
+Défaite - Mot : soixante-dixième - Erreurs : 6
+Défaite - Mot : couvrir - Erreurs : 6
+Victoire - Mot : peste - Erreurs : 4

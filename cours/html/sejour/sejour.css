@@ -1,0 +1,323 @@
+
+body {
+  font-family: "Montserrat", sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 500;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body{
+ 
+  color: #2b2b2b;
+  background: #fff;
+  line-height: 1.6;
+}
+
+img{
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a{
+  text-decoration: none;
+  color: inherit;
+}
+
+.center{
+  display: flex;
+  justify-content: center;
+}
+
+.center-align{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.text-justify{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  text-align: left;
+  max-width: 980px;
+  margin: 25px auto 0;
+  font-size: 14px;
+  line-height: 1.9;
+  opacity: .92;
+}
+
+.right-align{
+  text-align: left; 
+}
+
+.box-content{
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.small{
+  display: inline-block;
+
+  text-transform: uppercase;
+  letter-spacing: .28em;
+  font-size: 12px;
+  opacity: .75;
+}
+
+.blue-text{
+  color: #2c6f79;
+}
+
+.btn-primary{
+  display: inline-block;
+  padding: 12px 18px;
+  border-radius: 4px;
+  font-size: 14px;
+  border: 0;
+  background: #90a9b8; 
+  color: #fff;
+  transition: transform .12s ease, filter .12s ease;
+}
+
+.btn-primary:hover{
+  filter: brightness(0.95);
+  transform: translateY(-1px);
+}
+
+
+#firstSection .btn-primary,
+#Darwin .btn-primary{
+  background: #cdbb9f; 
+  color: #2b2b2b;
+}
+
+#reservation .btn-primary{
+  background: #cdbb9f;
+  color: #2b2b2b;
+}
+
+
+#header{
+  min-height: 100vh;
+  padding: 50px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+ 
+  background-image: url("../img/chambre-roseraie.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: #fff;
+  position: relative;
+}
+
+
+#header::before{
+  content:"";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,.18);
+}
+
+#header h1,
+#header .center{
+  position: relative;
+  z-index: 1;
+}
+
+#header h1{
+  text-transform: uppercase;
+  font-weight: 500;
+  letter-spacing: .18em;
+  line-height: 1.15;
+  font-size: clamp(28px, 4vw, 52px);
+  max-width: 950px;
+  margin: 0 0 18px 0;
+}
+
+
+#firstSection{
+  padding: 70px 50px 55px;
+  text-align: center;
+}
+
+#firstSection h2{
+
+  font-weight: 500;
+  letter-spacing: .12em;
+  line-height: 1.05;
+  margin: 0;
+  font-size: 54px;
+}
+
+#firstSection .center{
+  justify-content: flex-end; 
+  margin-top: 25px;
+}
+
+.background{
+  background: #2c6f79;
+  padding: 0;
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.background img{
+  width: min(980px, 90vw);
+  border: 18px solid #fff; 
+  background: #fff;
+}
+
+
+#Darwin{
+  padding: 70px 50px 60px;
+}
+
+#Darwin > div:first-child{
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+#Darwin h2{
+
+  font-weight: 500;
+  letter-spacing: .12em;
+  font-size: 54px;
+  margin: 10px 0 0;
+}
+
+
+.room-container{
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+
+.room-content h3{
+
+  text-transform: uppercase;
+  letter-spacing: .22em;
+  font-weight: 600;
+  margin: 0 0 6px;
+  font-size: 20px;
+}
+
+.room-content h4{
+ 
+  font-style: italic;
+  font-weight: 400;
+  opacity: .75;
+  margin: 0 0 14px;
+}
+
+.room-content p{
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.9;
+  opacity: .92;
+}
+
+.room-content .center{
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+
+.room-image{
+  overflow: hidden;
+  border-radius: 999px;
+}
+
+.room-image img{
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+}
+
+
+#reservation{
+  background: #2c6f79;
+  color: #fff;
+  text-align: center;
+  padding: 70px 50px;
+}
+
+#reservation h2{
+  
+  text-transform: uppercase;
+  font-weight: 500;
+  letter-spacing: .18em;
+  margin: 0 0 14px;
+  font-size: 26px;
+}
+
+#reservation p{
+  max-width: 980px;
+  margin: 0 auto 22px;
+  font-size: 14px;
+  line-height: 1.9;
+  opacity: .95;
+}
+
+@media (max-width: 900px){
+  #firstSection h2,
+  #Darwin h2{
+    font-size: 38px;
+  }
+
+  #firstSection{
+    padding: 55px 20px;
+  }
+
+  .text-justify{
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-top: 20px;
+  }
+
+  #firstSection .center{
+    justify-content: center;
+  }
+
+  .background{
+    min-height: 420px;
+    padding: 60px 0;
+  }
+
+  #Darwin{
+    padding: 55px 20px;
+  }
+
+  .room-container{
+    grid-template-columns: 1fr;
+  }
+
+  .room-image img{
+    height: 300px;
+  }
+
+  .room-content .center{
+    justify-content: center;
+  }
+
+  #reservation{
+    padding: 60px 20px;
+  }
+}
