@@ -9,10 +9,11 @@
 
 body {
     font-family: 'Montserrat', sans-serif;
-    font-size: 15px;
+    font-size: 20px;
     background-color: #F5F5F7;
     color: #1F1F1F;
     line-height: 1.5;
+    margin: 0 100px;
 }
 
 
@@ -20,8 +21,8 @@ body {
 /* haut de la page*/
 
 header {
-    background-color: #FFFFFF;
-    padding: 15px 80px;
+    background-color:#F5F5F7;
+    padding: 15px 180px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -29,6 +30,9 @@ header {
     position: sticky;
     top: 0;
     z-index: 100;
+    margin-bottom: 50px;
+    margin-left: -100px;
+    margin-right: -100px;
 }
 
 .logo img {
@@ -46,7 +50,7 @@ header nav a {
     color: #1F1F1F;
     padding: 8px 18px;
     border-radius: 20px;
-    font-size: 14px;
+    font-size: 20px;
     font-weight: 500;
     transition: background-color 0.2s ease;
 }
@@ -76,7 +80,7 @@ header nav a:last-child:hover {
     padding: 12px 24px;
     border-radius: 25px;
     text-decoration: none;
-    font-size: 14px;
+    font-size: 20px;
     font-weight: 600;
     transition: background-color 0.2s ease;
     margin-top: 20px;
@@ -108,7 +112,7 @@ header nav a:last-child:hover {
     display: inline-block;
     padding: 4px 10px;
     border-radius: 20px;
-    font-size: 12px;
+    font-size: 20px;
     font-weight: 600;
 }
 .tag-gris {
@@ -154,7 +158,7 @@ header nav a:last-child:hover {
 }
 
 .carte h3 {
-    font-size: 15px;
+    font-size: 20px;
     font-weight: 700;
     color: #1F1F1F;
     padding: 14px 16px 6px;
@@ -162,7 +166,7 @@ header nav a:last-child:hover {
 
 .carte p {
     color: #6C6C6C;
-    font-size: 13px;
+    font-size: 20px;
     line-height: 1.5;
     padding: 0 16px 12px;
 }
@@ -184,69 +188,59 @@ header nav a:last-child:hover {
     padding: 70px 80px;
     display: flex;
     align-items: center;
-    gap: 60px;
+    gap: 0;
 }
 
 .hero p:first-child {
-    background-color: #EFEFF4;
+    background-color: #FFFFFF;
     border: 1px solid #D4D4D8;
     padding: 5px 14px;
     border-radius: 20px;
-    font-size: 13px;
+    font-size: 20px;
     color: #6C6C6C;
     display: inline-block;
 }
 
 .hero h1 {
-    font-size: 42px;
+    font-size: 60px;
     font-weight: 700;
     color: #1F1F1F;
-    line-height: 1.2;
+   
     margin: 20px 0;
 }
 
 .hero p:nth-child(3) {
     color: #6C6C6C;
-    font-size: 15px;
-    line-height: 1.6;
+    font-size: 20px;
+
 }
 
 .hero ul {
-    list-style: none;
     margin: 20px 0;
+    padding-left: 20px;
 }
 
 .hero ul li {
     margin-bottom: 10px;
-    padding-left: 20px;
-    position: relative;
-    font-size: 14px;
+    font-size: 17px;
     font-weight: 500;
 }
-
-.hero ul li::before {
-    content: "\2022";
-    position: absolute;
-    left: 0;
-    color: #156FF7;
-    font-weight: bold;
-}
-
 .hero-text {
     flex: 1;
+    width: 100%;
+
 }
 
 .hero-image {
     flex: 1;
     display: flex;
     justify-content: center;
-    align-items: center;
-    padding: 20px;
 }
 
 .hero-image img {
-    max-width: 650px;
     width: 100%;
+    display: block;
+    gap: 20px;
 }
 
 
@@ -264,26 +258,28 @@ header nav a:last-child:hover {
 
 .multi-jeux h2 {
     grid-column: 1 / -1;
-    font-size: 30px;
+    font-size: 50px;
     font-weight: 700;
-    margin-bottom: 8px;
 }
 
 .multi-jeux > p {
     grid-column: 1 / -1;
     color: #6C6C6C;
-    font-size: 15px;
+    font-size: 20px;
     margin-bottom: 10px;
 }
+
 
 /* section CATALOGUE */
 .catalogue {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: auto auto auto;
-    background-color: #F5F5F7;
-    padding: 30px;
+    background-color: #FFFFFF;
+    padding: 70px 130px;
     gap: 0  40px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto 1fr;
+    margin-left: -100px;
+    margin-right: -100px;
 }
 
 .catalogue img {
@@ -294,32 +290,30 @@ header nav a:last-child:hover {
     object-fit: cover;
     display: block;
     border-radius: 16px;
-
+    padding-left: 50px;
 }
 
 .catalogue h2 {
     grid-column: 2;
     grid-row: 1;
-    font-size: 30px;
+    font-size: 50px;
     font-weight: 700;
-    padding-top: 20px;
-    align-self: end;
+    Padding: 40px 10px 20px 0;
+
 }
 
 .catalogue p {
-    grid-column: 2;
-    grid-row: 2;
     color: #6C6C6C;
-    font-size: 15px;
+    font-size: 20px;
     line-height: 1.6;
-    padding: 10px 0;
+    padding: 0 0 10px 0;
+    margin: 0;
 }
 
 .catalogue .bouton-bleu {
-    grid-column: 2;
-    grid-row: 3;
     align-self: start;
     justify-self: start;
+    margin-top: 10px;
 }
 
 
@@ -327,20 +321,21 @@ header nav a:last-child:hover {
 /* section INTRO */
 
 .intro {
-    padding: 60px 80px 30px;
+    padding: 60px 180px 30px;
     background-color: #F5F5F7;
-    border-bottom: 1px solid #D4D4D8;
+    margin-left: -100px;
+    margin-right: -100px;
 }
 
 .intro h1 {
-    font-size: 36px;
+    font-size: 50px;
     font-weight: 700;
     margin-bottom: 10px;
 }
 
 .intro p {
-    color: #F5F5F7;
-    font-size: 15px;
+    color: #6C6C6C;
+    font-size: 20px;
 }
 
 
@@ -354,7 +349,15 @@ header nav a:last-child:hover {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 20px;
-    align-items: start;
+    align-items: stretch;
+}
+
+.horreur {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.narratif {
+    grid-template-columns: repeat(2, 1fr);
 }
 
 .action {
@@ -373,9 +376,10 @@ header nav a:last-child:hover {
 .horreur h2,
 .narratif h2 {
     grid-column: 1 / -1;
-    font-size: 26px;
+    font-size: 30px;
     font-weight: 700;
-    margin-bottom: 6px;
+    margin-bottom: 10px;
+    margin-top: -30px;
 }
 
 .action > p,
@@ -383,36 +387,38 @@ header nav a:last-child:hover {
 .narratif > p {
     grid-column: 1 / -1;
     color: #6C6C6C;
-    font-size: 14px;
+    font-size: 20px;
     margin-bottom: 10px;
+     margin-top: -30px;
 }
 
 
 
 /* partie commander.html*/
 .commander {
-    display: flex;
-    align-items: flex-start;
-    gap: 0;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 60px;
+    align-items: start;
+    padding: 60px 80px;
 }
 /* section PRODUIT */
 .produit {
-    padding: 60px 80px;
     background-color: #F5F5F7;
-    flex: 1;
+    gap: 20px;
 }
 
 .produit h1 {
-    font-size: 36px;
+    font-size: 60px;
     font-weight: 700;
     margin-bottom: 16px;
 }
 
 .produit > p {
     color: #6C6C6C;
-    font-size: 15px;
-    line-height: 1.7;
-    margin-bottom: 28px;
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 10px;
 }
 
 .produit .carte {
@@ -420,8 +426,9 @@ header nav a:last-child:hover {
 }
 
 .produit .carte img {
-    aspect-ratio: 4 / 3;
+ aspect-ratio: 4/ 3;
     object-fit: cover;
+    
 }
 
 .info {
@@ -432,12 +439,14 @@ header nav a:last-child:hover {
 }
 
 .info p {
+    margin-left: -20px;
     color: #6C6C6C;
-    font-size: 14px;
+    font-size: 20px;
     line-height: 1.5;
 }
 .info ul {
     margin-top:15px;
+    margin-left: -10px;
     color: #6C6C6C;
 }
 .case-bleu > p {
@@ -446,15 +455,14 @@ header nav a:last-child:hover {
     border: 1px solid #B3D7FF;
     border-radius: 10px;
     padding: 20px 24px;
-    font-size: 14px;
+    font-size: 20px;
     line-height: 1.6;
 }
 /* section FORMULAIRE */
 
 .formulaire {
-    padding: 60px 40px 60px 15px;
+    padding: 0px 40px 60px 0px;
     background-color: #F5F5F7;
-    flex: 1;
 }
 
 .formulaire form {
@@ -463,22 +471,24 @@ header nav a:last-child:hover {
     border-radius: 12px;
     padding: 40px;
     max-width: 600px;
-    margin: 0 auto;
+    width: 100%;
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 20px;
 }
 
 .formulaire form h2 {
-    font-size: 22px;
+    font-size: 30px;
     font-weight: 700;
     margin-bottom: 8px;
 }
 
 .formulaire label {
-    font-size: 14px;
+    font-size: 20px;
     font-weight: 600;
     margin-bottom: -6px;
+    color: #1F1F1F;
+
 }
 
 .formulaire input,
@@ -488,7 +498,7 @@ header nav a:last-child:hover {
     border: 1px solid #D4D4D8;
     border-radius: 8px;
     font-family: 'Montserrat', sans-serif;
-    font-size: 14px;
+    font-size: 20px;
     color: #1F1F1F;
     background-color: #FFFFFF;
     transition: border-color 0.2s ease;
@@ -503,7 +513,7 @@ header nav a:last-child:hover {
     border-radius: 25px;
     padding: 14px 32px;
     font-family: 'Montserrat', sans-serif;
-    font-size: 15px;
+    font-size: 20px;
     font-weight: 600;
     cursor: pointer;
     transition: background-color 0.2s ease;
@@ -514,19 +524,26 @@ header nav a:last-child:hover {
 .formulaire button[type="submit"]:hover {
     background-color: #0F5DD2;
 }
-
+.message_finale {
+    color: #6C6C6C;
+    font-size: 12px;
+    margin-top: 8px;
+}
 
 
 /* bas de la page */
 
 footer {
     background-color: #EFEFF4;
-    padding: 40px 80px;
+    padding: 40px 180px;
     border-top: 1px solid #D4D4D8;
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
     gap: 40px;
+    margin-top: 50px;
+    margin-left: -100px;
+    margin-right: -100px;
 }
 
 .footer-logo img {
@@ -537,8 +554,7 @@ footer {
 
 .footer-logo p {
     color: #6C6C6C;
-    font-size: 13px;
-    max-width: 300px;
+    font-size: 20px;
     line-height: 1.5;
 }
 
@@ -546,12 +562,13 @@ footer nav {
     display: flex;
     flex-direction: column;
     gap: 8px;
+    
 }
 
 footer nav a {
     text-decoration: none;
     color: #6C6C6C;
-    font-size: 14px;
+    font-size: 20px;
     transition: color 0.2s ease;
 }
 
@@ -567,14 +584,14 @@ footer nav a:hover {
 
 .footer-copyright p {
     color: #6C6C6C;
-    font-size: 13px;
+    font-size: 20px;
     margin-bottom: 8px;
 }
 
 .footer-copyright a {
     color: #156FF7;
     text-decoration: none;
-    font-size: 14px;
+    font-size: 20px;
 }
 
 .footer-copyright a:hover {
