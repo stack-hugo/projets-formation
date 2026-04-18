@@ -3,280 +3,235 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HM Insight - De la collecte de données à l'action stratégique</title>
-    <meta name="description" content="HM Insight, leader belge de la collecte de données. Maximisez votre potentiel grâce à notre panel de plus de 350.000 répondants.">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-
+    <title>HM Insight</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="figma.css">
 </head>
 <body>
 
-
-        <!-- HEADER -->
+    <!-- HEADER -->
     <header class="header">
-        <div class="container header__inner">
-            <a href="#accueil" class="header__logo" aria-label="HM Insight - Accueil">
+        <div class="container header_inner">
+            <a href="#accueil" class="header_logo">
                 <img src="img/logo.png" alt="HM Insight">
             </a>
 
-            <nav class="header__nav" aria-label="Navigation principale">
+            <nav class="header_nav">
                 <ul class="nav-list">
-                    <li><a href="#accueil" class="nav-list__link">Accueil</a></li>
-                    <li><a href="#apropos" class="nav-list__link">À propos</a></li>
-                    <li><a href="#services" class="nav-list__link">Nos services</a></li>
-                    <li><a href="#promesse" class="nav-list__link">Notre promesse</a></li>
-                    <li><a href="#cases" class="nav-list__link">Cases</a></li>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#apropos">À propos</a></li>
+                    <li><a href="#services">Nos services</a></li>
+                    <li><a href="#promesse">Notre promesse</a></li>
+                    <li><a href="#cases">Cases</a></li>
                 </ul>
             </nav>
 
-            <a href="#contact" class="btn btn--primary header__cta">
-                CONTACTEZ-NOUS
-                <span class="btn__arrow" aria-hidden="true">→</span>
+            <a href="#contact" class="bouton-rose">
+                CONTACTEZ-NOUS <span>→</span>
             </a>
 
-
-
-         <!-- Actions mobiles -->
-            <div class="header__mobile-actions">
-                <a href="#contact" class="header__mail" aria-label="Nous écrire">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <div class="header_mobile-actions">
+                <a href="#contact" class="header_mail">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <rect x="3" y="5" width="18" height="14" rx="2"/>
                         <path d="M3 7l9 6 9-6"/>
                     </svg>
                 </a>
-                <button class="header__menu-btn" aria-label="Ouvrir le menu">
-                    <span class="header__menu-label">MENU</span>
-                    <span class="header__menu-icon" aria-hidden="true">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </span>
+                <button class="header_menu-btn">
+                    MENU <span class="burger">☰</span>
                 </button>
             </div>
         </div>
     </header>
 
-    <main>
+    <!-- 1. HERO -->
+    <section class="hero" id="accueil">
+        <div class="hero_visual">
+            <img src="img/hero-wave.png" alt="">
+        </div>
 
+        <div class="container hero_inner">
+            <div class="hero_content">
+                <h1 class="hero_title">
+                    De la collecte de données à l'action stratégique :
+                    Maximisez votre potentiel
+                </h1>
 
-        <!--HERO -->
-        <section class="hero" id="accueil">
-            <div class="hero__visual" aria-hidden="true">
-                <img src="img/hero-wave.png" alt="">
-            </div>
-
-            <div class="container hero__inner">
-                <div class="hero__content">
-                    <h1 class="hero__title">
-                        De la collecte de données à l'action stratégique&nbsp;:
-                        Maximisez votre potentiel
-                    </h1>
-
-                    <div class="hero__buttons">
-                        <a href="#contact" class="btn btn--primary">CONTACTEZ-NOUS</a>
-                        <a href="#services" class="btn btn--outline">VOIR NOS SERVICES</a>
-                    </div>
+                <div class="hero_buttons">
+                    <a href="#contact" class="bouton-rose">CONTACTEZ-NOUS</a>
+                    <a href="#services" class="bouton-contour">VOIR NOS SERVICES</a>
                 </div>
             </div>
+        </div>
 
-            <div class="hero__scroll" aria-hidden="true">
-                <span>Scroll Down</span>
-                <svg width="16" height="10" viewBox="0 0 16 10" fill="none">
-                    <path d="M1 1l7 7 7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-            </div>
-        </section>
+        <div class="hero_scroll">
+            <span>Scroll Down</span>
+            <svg width="16" height="10" viewBox="0 0 16 10" fill="none">
+                <path d="M1 1l7 7 7-7" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+        </div>
+    </section>
 
+    <!-- 2. À PROPOS -->
+    <section class="about" id="apropos">
+        <div class="container">
+            <div class="about_card">
+                <div class="about_image">
+                    <img src="img/about-people.jpg" alt="">
+                </div>
 
+                <div class="about_content">
+                    <h2 class="about_title">Là où les données forgent l'avenir.</h2>
 
-        <!--À PROPOS-->
-        <section class="about" id="apropos">
-            <div class="container">
-                <div class="about__card">
-                    <div class="about__image">
-                        <img src="img/about-people.jpg" alt="Vue aérienne d'une foule de personnes">
-                    </div>
+                    <p>Notre mission, en tant que leader belge, consiste à démocratiser l'accès aux données et à faciliter les découvertes scientifiques significatives.</p>
 
-                    <div class="about__content">
-                        <h2 class="about__title">Là où les données forgent l'avenir.</h2>
+                    <p>Grâce à notre panel de plus de 350.000 répondants, soutenu par notre expertise inégalée en matière de science des données, nous vous offrons la possibilité de couvrir un large éventail de critères de recrutement.</p>
 
-                        <p>Notre mission, en tant que leader belge, consiste à démocratiser l'accès aux données et à faciliter les découvertes scientifiques significatives.</p>
+                    <p>Nos 150 segments nous permettent de vous offrir des échantillons adaptés à vos besoins spécifiques et ceux de vos clients.</p>
 
-                        <p>Grâce à notre panel de plus de 350.000 répondants, soutenu par notre expertise inégalée en matière de science des données, nous vous offrons la possibilité de couvrir un large éventail de critères de recrutement.</p>
-
-                        <p>Nos 150 segments nous permettent de vous offrir des échantillons adaptés à vos besoins spécifiques et ceux de vos clients.</p>
-
-                        <a href="#" class="btn btn--primary">
-                            EN SAVOIR PLUS
-                            <span class="btn__arrow" aria-hidden="true">→</span>
-                        </a>
-                    </div>
+                    <a href="#" class="bouton-rose">EN SAVOIR PLUS <span>→</span></a>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
+    <!-- 3. SERVICES -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="services_card">
+                <h2 class="services_title">
+                    Un communauté de passionnés, de<br>
+                    chercheurs et d'experts en marketing.
+                </h2>
 
-        <!--SERVICES -->
-        <section class="services" id="services">
-            <div class="container">
-                <div class="services__card">
-                    <h2 class="services__title">
-                        Un communauté de passionnés, de<br>
-                        chercheurs et d'experts en marketing.
-                    </h2>
-
-                    <div class="services__grid">
-                        <!-- Card 1 -->
-                        <article class="service-card">
-                            <div class="service-card__image">
-                                <img src="img/service-1.jpg" alt="Illustration récolte de données">
-                            </div>
-                            <h3 class="service-card__title">Récolte de Données</h3>
-                            <p class="service-card__text">Collecte ciblée, validation rigoureuse et analyse efficace de vos données</p>
-                            <a href="#" class="service-card__link" aria-label="En savoir plus sur la récolte de données">
-                                <span aria-hidden="true">→</span>
-                            </a>
-                        </article>
-
-                        <!-- Card 2 -->
-                        <article class="service-card">
-                            <div class="service-card__image">
-                                <img src="img/service-2.jpg" alt="Illustration enrichissement de données">
-                            </div>
-                            <h3 class="service-card__title">Enrichissement de données</h3>
-                            <p class="service-card__text">Enrichissez vos données avec des insights précis, validés et intégrés efficacement</p>
-                            <a href="#" class="service-card__link" aria-label="En savoir plus sur l'enrichissement de données">
-                                <span aria-hidden="true">→</span>
-                            </a>
-                        </article>
-
-                        <!-- Card 3 -->
-                        <article class="service-card">
-                            <div class="service-card__image">
-                                <img src="img/service-3.jpg" alt="Illustration recrutement des répondants">
-                            </div>
-                            <h3 class="service-card__title">Recrutement des répondants</h3>
-                            <p class="service-card__text">Sélection, planification et gestion d'entretiens qualitatifs sur mesure</p>
-                            <a href="#" class="service-card__link" aria-label="En savoir plus sur le recrutement des répondants">
-                                <span aria-hidden="true">→</span>
-                            </a>
-                        </article>
-                    </div>
-
-                    <div class="services__footer">
-                        <p class="services__contact">
-                            Vous avez une demande particulière&nbsp;? <a href="#contact">Contactez-nous</a>
-                        </p>
-                        <a href="#" class="btn btn--primary">
-                            EN SAVOIR PLUS
-                            <span class="btn__arrow" aria-hidden="true">→</span>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
-
-        <!--STATS / PANEL-->
-        <section class="stats" id="promesse">
-            <div class="container stats__inner">
-                <ul class="stats__list">
-                    <li class="stat">
-                        <span class="stat__number">4M+</span>
-                        <span class="stat__label">de données exploitables</span>
-                    </li>
-                    <li class="stat">
-                        <span class="stat__number">350K+</span>
-                        <span class="stat__label">panelistes inscrits &amp; fidèles</span>
-                    </li>
-                    <li class="stat">
-                        <span class="stat__number">150+</span>
-                        <span class="stat__label">segments de recrutement</span>
-                    </li>
-                </ul>
-
-                <div class="stats__content">
-                    <h2 class="stats__title">Notre Panel: Bien plus qu'une collection de données</h2>
-
-                    <p>Avec une représentation équilibrée de toutes les catégories d'âge, de genre et de situations géographiques et sociales, nous nous engageons à valoriser la voix de chaque individu.</p>
-
-                    <p>Guidés par des normes strictes d'inclusivité, nous garantissons une représentativité authentique qui capture la richesse que nous offre la diversité si spécifique de la Belgique.</p>
-
-                    <a href="#" class="btn btn--primary">
-                        EN SAVOIR PLUS
-                        <span class="btn__arrow" aria-hidden="true">→</span>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-
-        <!--CTA-->
-        <section class="cta" id="contact">
-            <div class="container">
-                <div class="cta__card">
-                    <div class="cta__content">
-                        <h2 class="cta__title">Vous êtes prêt à rejoindre l'aventure&nbsp;?</h2>
-
-                        <p class="cta__text">Nous serons ravis d'échanger davantage concernant vos éventuelles questions et voir ensemble quelle stratégie nous pouvons mettre en place afin d'optimiser au mieux vos données.</p>
-
-                        <div class="cta__buttons">
-                            <a href="#" class="btn btn--outline-white">CONTACTEZ-NOUS</a>
-                            <a href="#" class="btn btn--outline-white">PRENDRE UN RDV</a>
+                <div class="services_grid">
+                    <div class="service-card">
+                        <div class="service-card_image">
+                            <img src="img/service-1.jpg" alt="">
                         </div>
+                        <h3 class="service-card_title">Récolte de Données</h3>
+                        <p class="service-card_text">Collecte ciblée, validation rigoureuse et analyse efficace de vos données</p>
+                        <a href="#" class="service-card_link">→</a>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card_image">
+                            <img src="img/service-2.jpg" alt="">
+                        </div>
+                        <h3 class="service-card_title">Enrichissement de données</h3>
+                        <p class="service-card_text">Enrichissez vos données avec des insights précis, validés et intégrés efficacement</p>
+                        <a href="#" class="service-card_link">→</a>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card_image">
+                            <img src="img/service-3.jpg" alt="">
+                        </div>
+                        <h3 class="service-card_title">Recrutement des répondants</h3>
+                        <p class="service-card_text">Sélection, planification et gestion d'entretiens qualitatifs sur mesure</p>
+                        <a href="#" class="service-card_link">→</a>
+                    </div>
+                </div>
+
+                <div class="services_footer">
+                    <p class="services_contact">
+                        Vous avez une demande particulière ? <a href="#contact">Contactez-nous</a>
+                    </p>
+                    <a href="#" class="bouton-rose">EN SAVOIR PLUS <span>→</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. STATS -->
+    <section class="stats" id="promesse">
+        <div class="container stats_inner">
+            <ul class="stats_list">
+                <li class="stat">
+                    <span class="stat_number">4M+</span>
+                    <span class="stat_label">de données exploitables</span>
+                </li>
+                <li class="stat">
+                    <span class="stat_number">350K+</span>
+                    <span class="stat_label">panelistes inscrits & fidèles</span>
+                </li>
+                <li class="stat">
+                    <span class="stat_number">150+</span>
+                    <span class="stat_label">segments de recrutement</span>
+                </li>
+            </ul>
+
+            <div class="stats_content">
+                <h2 class="stats_title">Notre Panel: Bien plus qu'une collection de données</h2>
+
+                <p>Avec une représentation équilibrée de toutes les catégories d'âge, de genre et de situations géographiques et sociales, nous nous engageons à valoriser la voix de chaque individu.</p>
+
+                <p>Guidés par des normes strictes d'inclusivité, nous garantissons une représentativité authentique qui capture la richesse que nous offre la diversité si spécifique de la Belgique.</p>
+
+                <a href="#" class="bouton-rose">EN SAVOIR PLUS <span>→</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. CTA -->
+    <section class="cta" id="contact">
+        <div class="container">
+            <div class="cta_card">
+                <div class="cta_content">
+                    <h2 class="cta_title">Vous êtes prêt à rejoindre l'aventure ?</h2>
+
+                    <p class="cta_text">Nous serons ravis d'échanger davantage concernant vos éventuelles questions et voir ensemble quelle stratégie nous pouvons mettre en place afin d'optimiser au mieux vos données.</p>
+
+                    <div class="cta_buttons">
+                        <a href="#" class="bouton-blanc">CONTACTEZ-NOUS</a>
+                        <a href="#" class="bouton-blanc">PRENDRE UN RDV</a>
                     </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-    </main>
-
-    
-    <!--FOOTER-->
+    <!-- 6. FOOTER -->
     <footer class="footer" id="cases">
         <div class="container">
-            <div class="footer__card">
-                <a href="#accueil" class="footer__logo" aria-label="HM Insight - Accueil">
+            <div class="footer_card">
+                <a href="#accueil" class="footer_logo">
                     <img src="img/logo-white.png" alt="HM Insight">
                 </a>
 
-                <nav class="footer__nav" aria-label="Navigation pied de page">
+                <nav class="footer_nav">
                     <ul>
                         <li><a href="#accueil">Accueil</a></li>
                         <li><a href="#apropos">À propos</a></li>
                         <li><a href="#services">Nos services</a></li>
                         <li><a href="#promesse">Notre promesse</a></li>
                         <li><a href="#cases">Cases</a></li>
-                        <li class="footer__nav--mobile-only"><a href="#contact">Contact</a></li>
+                        <li class="footer_nav--mobile-only"><a href="#contact">Contact</a></li>
                     </ul>
                 </nav>
 
-                <ul class="footer__socials" aria-label="Réseaux sociaux">
-                    <li><a href="#" aria-label="LinkedIn">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <ul class="footer_socials">
+                    <li><a href="#">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
                         </svg>
                     </a></li>
-                    <li><a href="#" aria-label="Instagram">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <li><a href="#">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
                         </svg>
                     </a></li>
-                    <li><a href="#" aria-label="Facebook">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <li><a href="#">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/>
                         </svg>
                     </a></li>
                 </ul>
 
-                <ul class="footer__legal">
+                <ul class="footer_legal">
                     <li><a href="#">Politique de confidentialité</a></li>
                     <li><a href="#">Mentions Légales</a></li>
-                    <li><a href="#">Terms &amp; condition</a></li>
+                    <li><a href="#">Terms & condition</a></li>
                 </ul>
             </div>
         </div>
