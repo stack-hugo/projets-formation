@@ -772,17 +772,31 @@ body {
         display: flex;
     }
 
+    .header_mail {
+        background-color: var(--color-primary);
+        color: var(--color-white);
+    }
+
+    /* HERO MOBILE */
     .hero {
-        padding: 100px 0 40px;
+        padding: 100px 0 20px;
+        text-align: center;
     }
 
     .hero_inner {
         min-height: auto;
+        justify-content: center;
+    }
+
+    .hero_content {
+        max-width: 100%;
+        text-align: center;
     }
 
     .hero_title {
         font-size: 22px;
-        margin: 0 0 28px 0;
+        margin: 0 0 32px 0;
+        text-align: center;
     }
 
     .hero_buttons {
@@ -790,23 +804,31 @@ body {
         grid-template-columns: 1fr 1fr;
         gap: 12px;
         margin-left: 0;
+        justify-content: center;
     }
 
     .hero_buttons a {
         padding: 13px 14px;
         font-size: 11px;
+        min-width: 0;
     }
 
     .hero_visual {
-        display: none;
+        display: block;
+    }
+
+    .hero_visual img {
+        min-width: 0;
+        width: 140%;
     }
 
     .hero_scroll {
         justify-content: center;
         padding-left: 0;
-        margin: 28px 0 0 0;
+        margin: 60px 0 0 0;
     }
 
+    /* ABOUT MOBILE */
     .about_card {
         padding: 24px;
     }
@@ -814,11 +836,6 @@ body {
     .about_title {
         font-size: 22px;
         margin: 0;
-        text-align: center;
-    }
-
-    .about_content {
-        text-align: center;
     }
 
     .about_content p {
@@ -827,11 +844,12 @@ body {
     }
 
     .about_content .bouton-rose {
-        align-self: center;
-        width: 100%;
+        align-self: flex-start;
+        width: auto;
         margin: 12px 0 0 0;
     }
 
+    /* SERVICES MOBILE */
     .services_card {
         padding: 32px 20px;
     }
@@ -846,63 +864,88 @@ body {
         gap: 16px;
     }
 
-    .service-card_title {
-        text-align: center;
-    }
-
     .service-card_text {
         font-size: 12px;
         margin: 0 0 20px 0;
-        text-align: center;
+    }
+
+    .service-card_link {
+        width: 50px;
+        height: 50px;
+        align-self: flex-end;
     }
 
     .services_footer {
         flex-direction: column;
         text-align: center;
+        gap: 20px;
+    }
+
+    .services_footer .services_contact {
+        font-size: 12px;
     }
 
     .services_footer .bouton-rose {
-        width: 100%;
+        width: auto;
     }
 
+    /* STATS MOBILE */
     .stats {
         padding: 40px 0;
     }
 
-    .stats_content {
-        order: 1;
+    .stats_inner {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
     }
 
-    .stats_list {
-        order: 2;
+    .stats_content {
+        display: contents;
     }
 
     .stats_title {
+        order: 1;
         font-size: 22px;
     }
 
     .stats_content p {
+        order: 2;
         font-size: 12px;
+        margin-right: 0;
+    }
+
+    .stats_list {
+        order: 3;
+        gap: 16px;
+        margin-top: 8px;
     }
 
     .stats_content .bouton-rose {
-        align-self: stretch;
+        order: 4;
+        align-self: center;
+        margin-top: 8px;
     }
 
     .stat {
-        padding: 18px 24px;
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        padding: 24px 28px;
         margin-left: 0;
     }
 
     .stat_number {
-        font-size: 22px;
-        min-width: 70px;
+        font-size: 28px;
+        min-width: 80px;
     }
 
     .stat_label {
-        font-size: 12px;
+        font-size: 13px;
+        white-space: normal;
     }
 
+    /* CTA MOBILE */
     .cta_card {
         padding: 40px 28px;
     }
@@ -917,32 +960,76 @@ body {
 
     .cta_buttons {
         flex-direction: column;
+        align-items: center;
+        gap: 12px;
     }
 
     .cta_buttons .bouton-blanc {
-        width: 100%;
+        width: auto;
+        min-width: 220px;
     }
 
+    /* 2e bouton (PRENDRE UN RDV) en blanc plein */
+    .cta_buttons .bouton-blanc:last-child {
+        background-color: var(--color-white);
+        color: var(--color-primary);
+    }
+
+    /* FOOTER MOBILE */
     .footer_card {
-        padding: 40px 24px;
+        padding: 48px 24px;
+        gap: 32px;
+    }
+
+    .footer_logo img {
+        height: 80px;
     }
 
     .footer_nav ul {
         flex-direction: column;
-        gap: 14px;
+        gap: 24px;
         text-align: center;
+        align-items: center;
+    }
+
+    .footer_nav a {
+        font-size: 22px;
+        font-weight: 400;
     }
 
     .footer_nav--mobile-only {
         display: block;
     }
 
+    .footer_socials {
+        gap: 14px;
+    }
+
+    .footer_socials a {
+        width: 36px;
+        height: 36px;
+    }
+
     .footer_legal {
         flex-direction: column;
-        gap: 10px;
+        gap: 12px;
+        align-items: center;
+        margin-top: 0;
     }
 
     .footer_legal li {
         max-width: none;
+        text-align: center;
+    }
+
+    .footer_legal li:not(:first-child) a {
+        padding-left: 0;
+        padding-top: 12px;
+    }
+
+    .footer_legal li:not(:first-child) a::before {
+        top: -8px;
+        left: 50%;
+        transform: translateX(-50%);
     }
 }
