@@ -9,6 +9,9 @@
 </head>
 <body>
 
+    <!-- TOGGLE SIDEBAR MOBILE (caché) -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
     <!-- HEADER -->
     <header class="header">
         <div class="container header_inner">
@@ -39,12 +42,36 @@
                         <path d="M3 7l9 6 9-6"/>
                     </svg>
                 </a>
-                <button class="header_menu-btn">
+                <label for="menu-toggle" class="header_menu-btn">
                     MENU <span class="burger">☰</span>
-                </button>
+                </label>
             </div>
         </div>
     </header>
+
+    <!-- SIDEBAR MOBILE -->
+    <aside class="sidebar">
+        <label for="menu-toggle" class="sidebar_close" aria-label="Fermer le menu">×</label>
+        <a href="#accueil" class="sidebar_logo">
+            <img src="img/logo.png" alt="HM Insight">
+        </a>
+        <nav class="sidebar_nav">
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#services">Nos services</a></li>
+                <li><a href="#promesse">Notre promesse</a></li>
+                <li><a href="#cases">Cases</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <a href="#contact" class="bouton-rose">
+            CONTACTEZ-NOUS <svg width="16" height="11" viewBox="0 0 20 14" fill="none">
+                <path d="M1 7h17m0 0l-6-6m6 6l-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </a>
+    </aside>
+    <label for="menu-toggle" class="sidebar_backdrop" aria-hidden="true"></label>
 
     <!-- 1. HERO -->
     <section class="hero" id="accueil">
@@ -66,12 +93,13 @@
             </div>
         </div>
 
-        <div class="hero_scroll">
+        <a href="#apropos" class="hero_scroll">
             <span>Scroll Down</span>
-            <svg width="16" height="10" viewBox="0 0 16 10" fill="none">
-                <path d="M1 1l7 7 7-7" stroke="currentColor" stroke-width="1.5"/>
+            <svg width="20" height="16" viewBox="0 0 20 16" fill="none">
+                <path d="M2 2l8 6 8-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M2 8l8 6 8-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
-        </div>
+        </a>
     </section>
 
     <!-- 2. À PROPOS -->

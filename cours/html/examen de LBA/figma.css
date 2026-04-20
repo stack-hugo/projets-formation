@@ -7,6 +7,10 @@
     padding: 0;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 img {
     max-width: 100%;
     display: block;
@@ -132,13 +136,12 @@ body {
 
 /* HEADER */
 .header {
-    position: absolute;
+    position: fixed;
     top: 0;
     left: 0;
     right: 0;
-    z-index: 10;
+    z-index: 50;
     padding: 28px 0;
-    background-color: transparent;
 }
 
 .header_inner {
@@ -206,11 +209,102 @@ body {
     line-height: 1;
 }
 
+/* SIDEBAR MOBILE */
+.menu-toggle {
+    display: none;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    right: -320px;
+    width: 280px;
+    height: 100vh;
+    z-index: 200;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding: 32px 28px;
+    background-color: var(--color-white);
+    box-shadow: -4px 0 20px rgba(0, 0, 0, 0.15);
+    transition: right 0.35s ease;
+    overflow-y: auto;
+}
+
+.sidebar_close {
+    align-self: flex-end;
+    width: 36px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    line-height: 1;
+    color: var(--color-text);
+    background-color: var(--color-bg-pink);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.sidebar_close:hover {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+.sidebar_logo img {
+    height: 40px;
+    width: auto;
+}
+
+.sidebar_nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.sidebar_nav a {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--color-text);
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    transition: 0.25s;
+}
+
+.sidebar_nav a:hover {
+    color: var(--color-primary);
+    padding-left: 8px;
+}
+
+.sidebar .bouton-rose {
+    justify-content: center;
+    margin-top: auto;
+}
+
+.sidebar_backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 150;
+    background-color: rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+}
+
+.menu-toggle:checked ~ .sidebar {
+    right: 0;
+}
+
+.menu-toggle:checked ~ .sidebar_backdrop {
+    display: block;
+}
+
 
 /* HERO */
 .hero {
     position: relative;
-    padding: 140px 0 80px;
+    padding-top: 160px;
     overflow: hidden;
 }
 
@@ -248,12 +342,13 @@ body {
 .hero_title {
     font-size: 40px;
     font-weight: 700;
-    margin-bottom: 40px;
+    margin:0 0 40px 60px;
 }
 
 .hero_buttons {
     display: flex;
     gap: 16px;
+    margin-left: 60px;
 }
 
 .hero_scroll {
@@ -262,11 +357,11 @@ body {
     display: flex;
     align-items: center;
     gap: 8px;
-    margin-top: 40px;
-    padding-left: 70px;
+    margin: 100px 0 0 60px;
+  
     font-size: 15px;
     font-weight: 700;
-    font-style: bold;
+  
 }
 
 
@@ -308,17 +403,19 @@ body {
 }
 
 .about_title {
+    margin: 0 30px 0 30px;
     font-size: 40px;
     font-weight: 700;
 }
 
 .about_content p {
+    margin: 0 64px 0 30px;
     font-weight: 500;
     font-size: 14px;
 }
 .about_content .bouton-rose {
     align-self: flex-start;
-    margin-top: 12px;
+    margin: 12px 0 0 30px;
     font-weight: 700;
 }
 
@@ -380,7 +477,7 @@ body {
 .service-card_text {
     font-size: 14px;
     color: var(--color-text);
-    margin-bottom: 20px;
+    margin:0 54px 20px 54px;
     flex: 1;
     text-align: center;
 
@@ -636,9 +733,17 @@ body {
         padding: 40px;
     }
 
+    .stats {
+        padding: 60px 20px;
+    }
+
     .stats_inner {
         grid-template-columns: 1fr;
         gap: 40px;
+    }
+
+    .stat {
+        margin-left: 0;
     }
 
     .services_card {
@@ -658,7 +763,8 @@ body {
     }
 
     .header_nav,
-    .header_cta {
+    .header_cta,
+    .header_inner > .bouton-rose {
         display: none;
     }
 
@@ -676,13 +782,14 @@ body {
 
     .hero_title {
         font-size: 22px;
-        margin-bottom: 28px;
+        margin: 0 0 28px 0;
     }
 
     .hero_buttons {
         display: grid;
         grid-template-columns: 1fr 1fr;
         gap: 12px;
+        margin-left: 0;
     }
 
     .hero_buttons a {
@@ -697,7 +804,7 @@ body {
     .hero_scroll {
         justify-content: center;
         padding-left: 0;
-        margin-top: 28px;
+        margin: 28px 0 0 0;
     }
 
     .about_card {
@@ -706,6 +813,7 @@ body {
 
     .about_title {
         font-size: 22px;
+        margin: 0;
         text-align: center;
     }
 
@@ -715,11 +823,13 @@ body {
 
     .about_content p {
         font-size: 12px;
+        margin: 0;
     }
 
     .about_content .bouton-rose {
         align-self: center;
         width: 100%;
+        margin: 12px 0 0 0;
     }
 
     .services_card {
@@ -742,6 +852,7 @@ body {
 
     .service-card_text {
         font-size: 12px;
+        margin: 0 0 20px 0;
         text-align: center;
     }
 
@@ -780,6 +891,7 @@ body {
 
     .stat {
         padding: 18px 24px;
+        margin-left: 0;
     }
 
     .stat_number {
