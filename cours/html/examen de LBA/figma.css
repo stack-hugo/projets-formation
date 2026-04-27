@@ -1,4 +1,6 @@
-/* RESET */
+/* ============================================
+   RESET
+   ============================================ */
 *,
 *::before,
 *::after {
@@ -9,6 +11,7 @@
 
 html {
     scroll-behavior: smooth;
+    overflow-x: hidden;
 }
 
 img {
@@ -33,7 +36,9 @@ button {
 }
 
 
-/* VARIABLES */
+/* ============================================
+    VARIABLES DE COULEURS
+   ============================================ */
 :root {
     --color-primary: #F72060;
     --color-dark: #252E49;
@@ -43,12 +48,15 @@ button {
 }
 
 
-/* BASE */
+/* ============================================
+   BASE
+   ============================================ */
 body {
     font-family: 'Montserrat', sans-serif;
     font-size: 14px;
     color: var(--color-text);
     background-color: var(--color-white);
+    overflow-x: hidden;
 }
 
 .container {
@@ -59,7 +67,9 @@ body {
 }
 
 
-/* BOUTONS */
+/* ============================================
+   BOUTONS
+   ============================================ */
 
 /* Bouton rose plein */
 .bouton-rose {
@@ -68,8 +78,8 @@ body {
     justify-content: center;
     gap: 10px;
     padding: 14px 28px;
-    font-size: 13px;
-    font-weight: 600;
+    font-size: 12px;
+    font-weight: 700;
     letter-spacing: 0.5px;
     text-transform: uppercase;
     background-color: var(--color-primary);
@@ -91,8 +101,8 @@ body {
     justify-content: center;
     gap: 10px;
     padding: 14px 28px;
-    font-size: 13px;
-    font-weight: 600;
+    font-size: 12px;
+    font-weight: 700;
     letter-spacing: 0.5px;
     text-transform: uppercase;
     background-color: transparent;
@@ -114,10 +124,10 @@ body {
     align-items: center;
     justify-content: center;
     gap: 10px;
-    padding: 14px 28px;
+    padding: 14px 36px;
     min-width: 180px;
-    font-size: 13px;
-    font-weight: 600;
+    font-size: 12px;
+    font-weight: 700;
     letter-spacing: 0.5px;
     text-transform: uppercase;
     background-color: transparent;
@@ -133,8 +143,20 @@ body {
     color: var(--color-primary);
 }
 
+/* Flèches dans tous les boutons + scroll-down + service-card */
+.bouton-rose svg,
+.bouton-contour svg,
+.bouton-blanc svg,
+.hero_scroll svg,
+.service-card_link svg {
+    width: 19px;
+    height: 11px;
+}
 
-/* HEADER */
+
+/* ============================================
+   HEADER
+   ============================================ */
 .header {
     position: fixed;
     top: 0;
@@ -152,8 +174,8 @@ body {
 }
 
 .header_logo img {
-    height: 48px;
-    width: auto;
+    height: 50px;
+    width: 59px;
 }
 
 .header_nav {
@@ -167,6 +189,8 @@ body {
 
 .nav-list a {
     font-size: 14px;
+    font-family:'Futura', sans-serif;
+    font-weight: 500;
     color: var(--color-text);
     transition: 0.25s;
 }
@@ -175,6 +199,7 @@ body {
     color: var(--color-primary);
 }
 
+/* Actions mobile visibles */
 .header_mobile-actions {
     display: none;
     align-items: center;
@@ -209,7 +234,12 @@ body {
     line-height: 1;
 }
 
-/* SIDEBAR MOBILE */
+
+/* ============================================
+   SIDEBAR MOBILE
+   ============================================ */
+
+/* Checkbox cachée (ouverture/fermeture) */
 .menu-toggle {
     display: none;
 }
@@ -233,11 +263,11 @@ body {
 
 .sidebar_close {
     align-self: flex-end;
-    width: 36px;
-    height: 36px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    width: 36px;
+    height: 36px;
     font-size: 28px;
     line-height: 1;
     color: var(--color-text);
@@ -265,10 +295,10 @@ body {
 
 .sidebar_nav a {
     display: block;
+    padding: 8px 0;
     font-size: 16px;
     font-weight: 600;
     color: var(--color-text);
-    padding: 8px 0;
     border-bottom: 1px solid #eee;
     transition: 0.25s;
 }
@@ -283,6 +313,7 @@ body {
     margin-top: auto;
 }
 
+/* Overlay sombre  */
 .sidebar_backdrop {
     display: none;
     position: fixed;
@@ -292,6 +323,7 @@ body {
     cursor: pointer;
 }
 
+/* États ouverts (quand la checkbox est cochée) */
 .menu-toggle:checked ~ .sidebar {
     right: 0;
 }
@@ -301,7 +333,9 @@ body {
 }
 
 
-/* HERO */
+/* ============================================
+   1. HERO
+   ============================================ */
 .hero {
     position: relative;
     padding-top: 160px;
@@ -312,8 +346,8 @@ body {
     position: absolute;
     inset: 0;
     z-index: 1;
-    pointer-events: none;
     overflow: hidden;
+    pointer-events: none;
 }
 
 .hero_visual img {
@@ -323,7 +357,7 @@ body {
     transform: translate(-50%, -50%);
     width: 100%;
     min-width: 1400px;
-      opacity: 0.3;
+    opacity: 0.3;
 }
 
 .hero_inner {
@@ -340,9 +374,9 @@ body {
 }
 
 .hero_title {
+    margin: 0 0 40px 60px;
     font-size: 40px;
     font-weight: 700;
-    margin:0 0 40px 60px;
 }
 
 .hero_buttons {
@@ -357,15 +391,15 @@ body {
     display: flex;
     align-items: center;
     gap: 8px;
-    margin: 100px 0 0 39px;
-  
+    margin: 100px 0 0 318px;
     font-size: 15px;
     font-weight: 700;
-  
 }
 
 
-/* ABOUT */
+/* ============================================
+   2. À PROPOS
+   ============================================ */
 .about {
     padding: 40px 0;
 }
@@ -375,23 +409,23 @@ body {
     grid-template-columns: 1fr 1fr;
     gap: 48px;
     align-items: start;
+    padding: 56px;
     background-color: var(--color-dark);
     border-radius: 24px;
-    padding: 56px;
     color: var(--color-white);
 }
 
 .about_image {
+    padding: 12px;
     background-color: var(--color-white);
     border-radius: 20px;
-    padding: 12px;
 }
 
 .about_image img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
     aspect-ratio: 1 / 1;
+    object-fit: cover;
     border-radius: 20px;
 }
 
@@ -403,16 +437,17 @@ body {
 }
 
 .about_title {
-    margin: 0 30px 0 30px;
+    margin: 0 30px;
     font-size: 40px;
     font-weight: 700;
 }
 
 .about_content p {
     margin: 0 64px 0 30px;
-    font-weight: 500;
     font-size: 14px;
+    font-weight: 500;
 }
+
 .about_content .bouton-rose {
     align-self: flex-start;
     margin: 12px 0 0 30px;
@@ -420,28 +455,29 @@ body {
 }
 
 
-/* SERVICES */
+/* ============================================
+   3. SERVICES
+   ============================================ */
 .services {
     padding: 40px 0;
 }
 
 .services_card {
+    padding: 72px 56px;
     background-color: var(--color-bg-pink);
     border-radius: 24px;
-    padding: 72px 56px;
-
 }
 
 .services_title {
-    font-size: 30px;
+    margin-bottom: 48px;
+    font-size: 35px;
     font-weight: 700;
     text-align: center;
-    margin-bottom: 48px;
 }
 
 .services_grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 24px;
     margin-bottom: 40px;
 }
@@ -449,16 +485,16 @@ body {
 .service-card {
     display: flex;
     flex-direction: column;
+    padding: 20px;
     background-color: var(--color-white);
     border-radius: 12px;
-    padding: 20px;
 }
 
 .service-card_image {
-    border-radius: 6px;
-    overflow: hidden;
     margin-bottom: 20px;
     aspect-ratio: 16 / 10;
+    border-radius: 6px;
+    overflow: hidden;
 }
 
 .service-card_image img {
@@ -468,22 +504,22 @@ body {
 }
 
 .service-card_title {
+    margin-bottom: 10px;
     font-size: 20px;
     font-weight: 700;
-    margin-bottom: 10px;
     text-align: center;
 }
 
 .service-card_text {
+    flex: 1;
+    margin: 0 54px 20px;
     font-size: 14px;
     color: var(--color-text);
-    margin:0 54px 20px 54px;
-    flex: 1;
     text-align: center;
-
 }
 
 .service-card_link {
+    align-self: flex-end;
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -492,15 +528,14 @@ body {
     background-color: var(--color-primary);
     color: var(--color-white);
     border-radius: 10px;
-    align-self: flex-end;
 }
 
 .services_footer {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 24px;
     flex-wrap: wrap;
+    gap: 24px;
 }
 
 .services_contact {
@@ -514,7 +549,9 @@ body {
 }
 
 
-/* STATS */
+/* ============================================
+   4. STATS
+   ============================================ */
 .stats {
     padding: 80px 0;
 }
@@ -543,14 +580,14 @@ body {
 }
 
 .stat_number {
+    min-width: 140px;
     font-size: 50px;
     font-weight: 700;
     color: var(--color-primary);
-    min-width: 140px;
 }
 
 .stat_label {
-    font-size: 16px;
+    font-size: 20px;
     font-weight: 500;
     white-space: nowrap;
 }
@@ -568,6 +605,7 @@ body {
 }
 
 .stats_content p {
+    max-width: 540px;
     margin-right: 200px;
     font-size: 14px;
     color: var(--color-text);
@@ -579,9 +617,11 @@ body {
 }
 
 
-/* CTA */
+/* ============================================
+   5. CTA
+   ============================================ */
 .cta {
-    padding: 40px 0 ;
+    padding: 40px 0;
 }
 
 .cta_card {
@@ -590,10 +630,11 @@ body {
     padding: 72px 40px;
     background-color: var(--color-primary);
     border-radius: 24px;
-    text-align: center;
     color: var(--color-white);
+    text-align: center;
 }
 
+/* Vague de fond en overlay */
 .cta_card::before {
     content: '';
     position: absolute;
@@ -613,25 +654,26 @@ body {
 }
 
 .cta_title {
-    margin:0 55px 16px 55px;
+    margin: 0 55px 16px;
     font-size: 40px;
     font-weight: 700;
 }
 
 .cta_text {
+    margin: 0 55px 32px;
     font-size: 14px;
-    margin:0 55PX 32px 55px;
 }
 
 .cta_buttons {
     display: flex;
     justify-content: center;
     gap: 16px;
-
 }
 
 
-/* FOOTER */
+/* ============================================
+   6. FOOTER
+   ============================================ */
 .footer {
     padding: 40px 0 80px;
 }
@@ -673,8 +715,8 @@ body {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 32px;
-    height: 32px;
+    width: 30px;
+    height: 30px;
     background-color: var(--color-white);
     color: var(--color-dark);
     border-radius: 50%;
@@ -688,11 +730,11 @@ body {
 
 .footer_legal {
     display: flex;
+    justify-content: center;
     gap: 32px;
-    margin-top: 16px;
     width: 100%;
     max-width: 560px;
-    justify-content: center;
+    margin-top: 16px;
 }
 
 .footer_legal li {
@@ -710,6 +752,7 @@ body {
     padding-left: 14px;
 }
 
+/* Petite point rose entre les liens */
 .footer_legal li:not(:first-child) a::before {
     content: '';
     position: absolute;
@@ -722,7 +765,9 @@ body {
 }
 
 
-/* RESPONSIVE TABLETTE */
+/* ============================================
+   RESPONSIVE TABLETTE (≤ 1024px)
+   ============================================ */
 @media (max-width: 1024px) {
     .hero_title {
         font-size: 36px;
@@ -752,14 +797,19 @@ body {
 }
 
 
-/* RESPONSIVE MOBILE */
+/* ============================================
+   RESPONSIVE MOBILE (≤ 768px)
+   ============================================ */
 @media (max-width: 768px) {
+
+    /* --- HEADER MOBILE --- */
     .header {
-        padding: 20px 0;
+        padding: 30px;
     }
 
     .header_logo img {
-        height: 40px;
+        height: 50px;
+        width: 59px;
     }
 
     .header_nav,
@@ -777,7 +827,8 @@ body {
         color: var(--color-white);
     }
 
-    /* HERO MOBILE */
+
+    /* --- HERO MOBILE --- */
     .hero {
         padding: 100px 0 20px;
         text-align: center;
@@ -794,16 +845,16 @@ body {
     }
 
     .hero_title {
-        font-size: 22px;
-        margin: 0 0 32px 0;
+        margin: 146px 51px 32px;
+        font-size: 20px;
         text-align: center;
     }
 
     .hero_buttons {
         display: grid;
         grid-template-columns: 1fr 1fr;
-        gap: 12px;
-        margin-left: 0;
+        gap: 10px;
+        margin: 0 30px;
         justify-content: center;
     }
 
@@ -818,45 +869,48 @@ body {
     }
 
     .hero_visual img {
-        min-width: 0;
         width: 140%;
+        min-width: 0;
     }
 
     .hero_scroll {
-        justify-content: center;
+        margin: 150px 95px 50px;
         padding-left: 0;
-        margin: 60px 0 0 0;
+        justify-content: center;
     }
 
-    /* ABOUT MOBILE */
+
+    /* --- ABOUT MOBILE --- */
     .about_card {
-        padding: 24px;
+        padding: 30px;
     }
 
     .about_title {
+        margin: 0 30px;
         font-size: 22px;
-        margin: 0;
     }
 
     .about_content p {
+        margin: 0 30px;
         font-size: 12px;
-        margin: 0;
     }
 
     .about_content .bouton-rose {
         align-self: flex-start;
         width: auto;
-        margin: 12px 0 0 0;
+        margin: 0 15px 30px;
     }
 
-    /* SERVICES MOBILE */
+
+    /* --- SERVICES MOBILE --- */
     .services_card {
         padding: 32px 20px;
     }
 
     .services_title {
-        font-size: 18px;
-        margin-bottom: 28px;
+        margin: 30px 0;
+        font-size: 20px;
+        text-align: center;
     }
 
     .services_grid {
@@ -864,9 +918,20 @@ body {
         gap: 16px;
     }
 
+    .service-card_image {
+        margin-bottom: 20px;
+    }
+
+    .service-card_title {
+        padding: 0 20px;
+        text-align: center;
+    }
+
     .service-card_text {
+        margin: 0 0 20px;
+        padding: 0 20px;
         font-size: 12px;
-        margin: 0 0 20px 0;
+        text-align: center;
     }
 
     .service-card_link {
@@ -878,7 +943,7 @@ body {
     .services_footer {
         flex-direction: column;
         text-align: center;
-        gap: 20px;
+        gap: 35px;
     }
 
     .services_footer .services_contact {
@@ -889,7 +954,9 @@ body {
         width: auto;
     }
 
-    /* STATS MOBILE */
+
+    /* --- STATS MOBILE --- */
+    /* contents pour que le bouton "EN SAVOIR PLUS" soit affiché APRÈS les stats cards */
     .stats {
         padding: 40px 0;
     }
@@ -906,19 +973,23 @@ body {
 
     .stats_title {
         order: 1;
+        margin: 0 52px;
+        padding: 0;
         font-size: 22px;
     }
 
     .stats_content p {
         order: 2;
+        margin: 0 52px;
+        padding: 0;
         font-size: 12px;
-        margin-right: 0;
     }
 
     .stats_list {
         order: 3;
         gap: 16px;
-        margin-top: 8px;
+        margin: 8px 0 0;
+        padding: 0;
     }
 
     .stats_content .bouton-rose {
@@ -931,13 +1002,13 @@ body {
         display: flex;
         align-items: center;
         gap: 24px;
+        margin: 0 52px;
         padding: 24px 28px;
-        margin-left: 0;
     }
 
     .stat_number {
-        font-size: 28px;
         min-width: 80px;
+        font-size: 28px;
     }
 
     .stat_label {
@@ -945,9 +1016,10 @@ body {
         white-space: normal;
     }
 
-    /* CTA MOBILE */
+
+    /* --- CTA MOBILE --- */
     .cta_card {
-        padding: 40px 28px;
+        padding: 80px 28px;
     }
 
     .cta_title {
@@ -969,16 +1041,17 @@ body {
         min-width: 220px;
     }
 
-    /* 2e bouton (PRENDRE UN RDV) en blanc plein */
+    /* 2e bouton (PRENDRE UN RDV) en blanc*/
     .cta_buttons .bouton-blanc:last-child {
         background-color: var(--color-white);
         color: var(--color-primary);
     }
 
-    /* FOOTER MOBILE */
+
+    /* --- FOOTER MOBILE --- */
     .footer_card {
-        padding: 48px 24px;
         gap: 32px;
+        padding: 48px 24px;
     }
 
     .footer_logo img {
@@ -987,9 +1060,9 @@ body {
 
     .footer_nav ul {
         flex-direction: column;
+        align-items: center;
         gap: 24px;
         text-align: center;
-        align-items: center;
     }
 
     .footer_nav a {
@@ -1012,8 +1085,8 @@ body {
 
     .footer_legal {
         flex-direction: column;
-        gap: 12px;
         align-items: center;
+        gap: 12px;
         margin-top: 0;
     }
 
@@ -1023,8 +1096,8 @@ body {
     }
 
     .footer_legal li:not(:first-child) a {
-        padding-left: 0;
         padding-top: 12px;
+        padding-left: 0;
     }
 
     .footer_legal li:not(:first-child) a::before {
