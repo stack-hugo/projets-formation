@@ -1,0 +1,19 @@
+{
+  "editor.formatOnSave": true,
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.wordWrap": "on",
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "files.eol": "\n",
+  "files.exclude": {
+    "**/.DS_Store": true
+  },
+  "emmet.includeLanguages": {
+    "php": "html"
+  },
+  "html.format.indentInnerHtml": true,
+  "[php]": {
+    "editor.defaultFormatter": "vscode.html-language-features"
+  }
+}
