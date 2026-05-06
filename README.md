@@ -13,12 +13,12 @@ Sommaire de tous mes projets pour les retrouver facilement.
 - [Examen LBA](cours/html/examen-lba/figma.html) — Recréation depuis un Figma
 
 ### JavaScript
-- [Todo-list](cours/javascript/Mon_Travail/todo-list/index.html) — Gestionnaire de tâches
-- [Exercices basiques](cours/javascript/exercice.basique/) — Tableaux + création d'éléments DOM
+- [Todo-list](cours/javascript/todo-list/index.html) — Gestionnaire de tâches
+- [Exercices basiques](cours/javascript/exercices-basiques/) — Tableaux + création d'éléments DOM
 
 ### PHP
-- [Jeu du pendu](cours/PHP/exercice.pendu/pendu.php) — Jeu complet avec score
-- [Horaire](cours/PHP/exercice.horaire/horaire.php) — Exercice horaire
+- [Jeu du pendu](cours/PHP/exercice-pendu/pendu.php) — Jeu complet avec score
+- [Horaire](cours/PHP/exercice-horaire/horaire.php) — Exercice horaire
 
 ---
 
