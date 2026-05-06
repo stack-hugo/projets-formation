@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio d'Hugo Degueldre, étudiant développeur web backend en alternance à l'IFAPME. Projets HTML, CSS, JavaScript, PHP." />
+  <meta name="author" content="Hugo Degueldre" />
+  <meta name="theme-color" content="#0F0F1A" />
+
+  <meta property="og:title" content="Hugo Degueldre — Développeur Web Backend" />
+  <meta property="og:description" content="Étudiant développeur web backend, en recherche de stage." />
+  <meta property="og:type" content="website" />
+
+  <title>Hugo Degueldre — Portfolio Développeur Web</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Aller au contenu</a>
+
+  <header>
+    <nav aria-label="Navigation principale">
+      <a href="#hero" class="logo">&lt;HugoDev /&gt;</a>
+
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#hero">Accueil</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="#cv">CV</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section id="hero" class="section hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="hero-badge">Disponible pour un stage</span>
+          <h1>
+            Bonjour, je suis<br />
+            <span class="gradient-text">Hugo Degueldre</span>
+          </h1>
+          <p class="hero-sub">
+            Étudiant développeur web backend en alternance à l'IFAPME, passionné de programmation et autodidacte.
+            Je combine une solide logique informatique avec une vraie curiosité pour les technologies du web.
+          </p>
+          <div class="btn-group">
+            <a href="#projects" class="btn btn-primary">Voir mes projets</a>
+            <a href="#contact" class="btn btn-outline">Me contacter</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <div class="stat-val">HTML/CSS</div>
+              <div class="stat-lbl">Appris en formation</div>
+            </div>
+            <div class="stat">
+              <div class="stat-val">JavaScript</div>
+              <div class="stat-lbl">Autodidacte &amp; formation</div>
+            </div>
+            <div class="stat">
+              <div class="stat-val">PHP</div>
+              <div class="stat-lbl">En formation active</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="code-window">
+            <div class="code-bar">
+              <span></span><span></span><span></span>
+              <em>profil.js</em>
+            </div>
+            <pre class="code-body"><code><span class="cm-key">const</span> <span class="cm-var">hugo</span> = {
+  <span class="cm-prop">nom</span>: <span class="cm-str">'Degueldre'</span>,
+  <span class="cm-prop">role</span>: <span class="cm-str">'Backend Dev'</span>,
+  <span class="cm-prop">stack</span>: [<span class="cm-str">'HTML'</span>, <span class="cm-str">'CSS'</span>,
+           <span class="cm-str">'JS'</span>, <span class="cm-str">'PHP'</span>],
+  <span class="cm-prop">curieux</span>: <span class="cm-bool">true</span>,
+  <span class="cm-prop">apprend</span>() {
+    <span class="cm-key">return</span> <span class="cm-str">'tous les jours'</span>;
+  }
+};</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">// mes réalisations</span>
+          <h2 class="section-title">Projets récents</h2>
+          <p class="section-sub">Des projets concrets réalisés en formation, en stage et en autodidacte.</p>
+        </div>
+
+        <div class="projects-grid">
+
+          <a class="project-card reveal" href="../cours/html/examen%20de%20LBA/figma.html" target="_blank" rel="noopener">
+            <div class="card-header ch-pink"><span aria-hidden="true">🎯</span></div>
+            <div class="card-body">
+              <h3 class="card-title">HM Insight</h3>
+              <p class="card-desc">Reproduction pixel-perfect d'un design Figma — site vitrine pour une entreprise belge de data. Sidebar mobile, responsive complet.</p>
+              <div class="tags">
+                <span class="tag t-pink">HTML</span>
+                <span class="tag t-cyan">CSS</span>
+                <span class="tag t-purple">Responsive</span>
+                <span class="tag t-amber">Figma</span>
+              </div>
+              <div class="card-meta">
+                <span>Projet d'examen</span>
+                <span class="card-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="project-card reveal" href="../cours/html/sejour/sejour.html" target="_blank" rel="noopener">
+            <div class="card-header ch-purple"><span aria-hidden="true">🏨</span></div>
+            <div class="card-body">
+              <h3 class="card-title">La Roseraie</h3>
+              <p class="card-desc">Site vitrine pour un hôtel bruxellois. Hero plein écran, deux Google Fonts, layout grid, section chambres et responsive mobile.</p>
+              <div class="tags">
+                <span class="tag t-pink">HTML</span>
+                <span class="tag t-cyan">CSS</span>
+                <span class="tag t-green">Google Fonts</span>
+                <span class="tag t-amber">Grid</span>
+              </div>
+              <div class="card-meta">
+                <span>Projet de cours</span>
+                <span class="card-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="project-card reveal" href="../cours/PHP/exercice.pendu/pendu.php" target="_blank" rel="noopener">
+            <div class="card-header ch-mix"><span aria-hidden="true">🪢</span></div>
+            <div class="card-body">
+              <h3 class="card-title">Jeu du Pendu</h3>
+              <p class="card-desc">Jeu du pendu en PHP avec sessions, gestion des accents, proposition de lettres et de mots, sauvegarde des scores et dessin CSS du bonhomme.</p>
+              <div class="tags">
+                <span class="tag t-purple">PHP</span>
+                <span class="tag t-pink">Sessions</span>
+                <span class="tag t-cyan">CSS</span>
+                <span class="tag t-green">Fichiers</span>
+              </div>
+              <div class="card-meta">
+                <span>Projet de cours PHP</span>
+                <span class="card-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="project-card reveal" href="../cours/javascript/Mon_Travail/todo-list/index.html" target="_blank" rel="noopener">
+            <div class="card-header ch-amber"><span aria-hidden="true">✅</span></div>
+            <div class="card-body">
+              <h3 class="card-title">TODO List JS</h3>
+              <p class="card-desc">Application de gestion de tâches en JavaScript pur : ajout, modification, suppression, tri A-Z, tri par date, recherche et sauvegarde localStorage.</p>
+              <div class="tags">
+                <span class="tag t-amber">JavaScript</span>
+                <span class="tag t-pink">HTML</span>
+                <span class="tag t-cyan">CSS</span>
+                <span class="tag t-green">localStorage</span>
+              </div>
+              <div class="card-meta">
+                <span>Projet de cours JS</span>
+                <span class="card-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="project-card reveal" href="../stage/page%20web%201/index.html" target="_blank" rel="noopener">
+            <div class="card-header ch-cyan"><span aria-hidden="true">🎮</span></div>
+            <div class="card-body">
+              <h3 class="card-title">PS VR2 Hub</h3>
+              <p class="card-desc">Site multi-pages réalisé en stage : catalogue de jeux, formulaire de commande, header sticky et grilles CSS. 3 pages complètes.</p>
+              <div class="tags">
+                <span class="tag t-purple">HTML</span>
+                <span class="tag t-cyan">CSS</span>
+                <span class="tag t-green">Multi-pages</span>
+                <span class="tag t-amber">Stage</span>
+              </div>
+              <div class="card-meta">
+                <span>Projet de stage</span>
+                <span class="card-arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CV -->
+    <section id="cv" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">// mon profil</span>
+          <h2 class="section-title">Compétences &amp; Parcours</h2>
+          <p class="section-sub">Technologies apprises et expériences qui m'ont forgé.</p>
+        </div>
+
+        <div class="cv-grid">
+
+          <div class="reveal">
+            <h3 class="cv-heading">Stack technique</h3>
+
+            <div class="skill-item">
+              <div class="skill-row"><span>HTML / CSS</span><span class="muted">Formation</span></div>
+              <div class="bar-bg"><div class="bar-fill" data-fill="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-row"><span>JavaScript</span><span class="muted">Autodidacte + formation</span></div>
+              <div class="bar-bg"><div class="bar-fill" data-fill="55"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-row"><span>PHP</span><span class="muted">Formation en cours</span></div>
+              <div class="bar-bg"><div class="bar-fill" data-fill="45"></div></div>
+            </div>
+
+            <h3 class="cv-heading mt-lg">Langues</h3>
+            <div class="skill-item">
+              <div class="skill-row"><span>Français</span><span class="muted">Natif</span></div>
+              <div class="bar-bg"><div class="bar-fill" data-fill="100"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-row"><span>Anglais</span><span class="muted">B1</span></div>
+              <div class="bar-bg"><div class="bar-fill" data-fill="45"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-row"><span>Néerlandais</span><span class="muted">A1</span></div>
+              <div class="bar-bg"><div class="bar-fill" data-fill="15"></div></div>
+            </div>
+
+            <h3 class="cv-heading mt-lg">Soft skills</h3>
+            <div class="soft-skills">
+              <span class="tag t-purple">Travail en équipe</span>
+              <span class="tag t-cyan">Autodidacte</span>
+              <span class="tag t-pink">Rigueur</span>
+              <span class="tag t-green">Motivation</span>
+              <span class="tag t-amber">Polyvalence</span>
+              <span class="tag t-purple">Leadership</span>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <h3 class="cv-heading">Parcours</h3>
+            <ol class="timeline">
+
+              <li class="tl-item">
+                <span class="tl-dot"></span>
+                <div class="tl-year">Sept 2025 — Maintenant</div>
+                <div class="tl-title">Développeur web backend</div>
+                <p class="tl-sub">IFAPME · Formation en alternance — Limal<br />HTML, CSS, JavaScript, PHP, logique serveur.</p>
+              </li>
+
+              <li class="tl-item">
+                <span class="tl-dot"></span>
+                <div class="tl-year">Sept 2023 — Sept 2025</div>
+                <div class="tl-title">Bachelier E-business</div>
+                <p class="tl-sub">EPHEC · Campus Louvain-la-Neuve<br />Marketing digital, compréhension des besoins digitaux.</p>
+              </li>
+
+              <li class="tl-item">
+                <span class="tl-dot"></span>
+                <div class="tl-year">Sept 2022 — Sept 2023</div>
+                <div class="tl-title">Bachelier Marketing</div>
+                <p class="tl-sub">EPHEC · Campus Louvain-la-Neuve</p>
+              </li>
+
+              <li class="tl-item">
+                <span class="tl-dot"></span>
+                <div class="tl-year">2022 — Sept 2025</div>
+                <div class="tl-title">Aide polyvalente</div>
+                <p class="tl-sub">Châssis Degueldre (menuiserie familiale)<br />Tâches administratives, montage, finition et pose de châssis.</p>
+              </li>
+
+              <li class="tl-item">
+                <span class="tl-dot"></span>
+                <div class="tl-year">Mars 2022</div>
+                <div class="tl-title">Immersion en start-up</div>
+                <p class="tl-sub">Bim Bam Belge · Découverte du fonctionnement d'une start-up belge.</p>
+              </li>
+
+              <li class="tl-item">
+                <span class="tl-dot"></span>
+                <div class="tl-year">Depuis 15 ans</div>
+                <div class="tl-title">Chef scout — Incourt</div>
+                <p class="tl-sub">3 ans de responsabilité de chef pour baladins et scouts. Leadership, organisation, travail en équipe.</p>
+              </li>
+
+            </ol>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">// travaillons ensemble</span>
+          <h2 class="section-title">Me contacter</h2>
+          <p class="section-sub">Un projet, un stage, une question ? Je suis disponible !</p>
+        </div>
+
+        <div class="contact-grid">
+
+          <div class="contact-info reveal">
+            <h3 class="cv-heading">Coordonnées</h3>
+
+            <a href="mailto:hugodegueldre03@gmail.com" class="contact-item">
+              <span class="ci-icon" aria-hidden="true">✉</span>
+              <span>
+                <span class="ci-lbl">Email</span>
+                <span class="ci-val">hugodegueldre03@gmail.com</span>
+              </span>
+            </a>
+
+            <a href="tel:+32495220333" class="contact-item">
+              <span class="ci-icon" aria-hidden="true">📞</span>
+              <span>
+                <span class="ci-lbl">Téléphone</span>
+                <span class="ci-val">+32 495 22 03 33</span>
+              </span>
+            </a>
+
+            <div class="contact-item">
+              <span class="ci-icon" aria-hidden="true">📍</span>
+              <span>
+                <span class="ci-lbl">Localisation</span>
+                <span class="ci-val">Incourt, Belgique</span>
+              </span>
+            </div>
+
+            <div class="contact-item">
+              <span class="ci-icon" aria-hidden="true">🎓</span>
+              <span>
+                <span class="ci-lbl">Statut</span>
+                <span class="ci-val">En recherche de stage</span>
+              </span>
+            </div>
+
+            <div class="social-links">
+              <a href="#" class="social-btn" aria-label="GitHub" title="GitHub">GH</a>
+              <a href="#" class="social-btn" aria-label="LinkedIn" title="LinkedIn">in</a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstname">Prénom</label>
+                <input type="text" id="firstname" name="firstname" placeholder="Marie" required />
+              </div>
+              <div class="form-group">
+                <label for="lastname">Nom</label>
+                <input type="text" id="lastname" name="lastname" placeholder="Dupont" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="marie@exemple.com" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Sujet</label>
+              <input type="text" id="subject" name="subject" placeholder="Proposition de stage, question..." required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Décrivez votre demande..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block" id="submit-btn">Envoyer le message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>Conçu avec <span aria-label="cœur">♥</span> par Hugo Degueldre · <span id="year"></span></p>
+      <a href="#hero" class="back-top" aria-label="Revenir en haut">↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js" defer></script>
+</body>
+</html>
