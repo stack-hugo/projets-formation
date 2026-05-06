@@ -28,12 +28,6 @@ Sommaire de tous mes projets pour les retrouver facilement.
 
 ---
 
-## Mimo
-
-- [Exercice 1](Mimo/exercice_1.html)
-
----
-
 ## Stack utilisée
 
 HTML · CSS · JavaScript · PHP
