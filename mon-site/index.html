@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atelier Renard</title>
+     <link href="https://fonts.googleapis.com/css2?family=inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- =========================
+        Header 
+        ==========================-->
+    <header>
+        <nav class="header_nav">
+            <div class="logo">Atelier Renard</div>
+            <!-- Navigation desktop -->
+            <ul class="nav-list">
+                <li><a href="#">ACCUEIL</a></li>
+                <li><a href="#">PRESTATIONS</a></li>
+                <li><a href="#">À PROPOS</a></li>
+                <li><a href="#">CONTACT</a></li>
+            </ul>
+        </nav>
+        <!-- Navigation mobile -->
+          <div class="header_mobile-actions">
+                <a href="#contact" class="header_mail">
+                    <svg width="20" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="5" width="18" height="14" rx="2"/>
+                        <path d="M3 7l9 6 9-6"/>
+                    </svg>
+                </a>
+                <label for="menu-toggle" class="header_menu-btn">
+                    MENU <span class="burger">☰</span>
+                </label>
+            </div>
+    </header>
+
+    <!-- ========================
+         SIDEBAR MOBILE 
+         ========================-->
+    <aside class="sidebar">
+        <label for="menu-toggle" class="sidebar_close" aria-label="Fermer le menu">×</label>
+
+        <a href="#accueil" class="sidebar_logo">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2L2 7h20L12 2zM2 7v13h20V7M5 10h14M5 14h14"/>
+            </svg>
+             Atelier Renard
+        </a>
+
+        <nav class="sidebar_nav">
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#prestations">Prestations</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </aside>
+    <!-- Backdrop sombre derrière la sidebar -->
+    <label for="menu-toggle" class="sidebar_backdrop" aria-hidden="true"></label>
+
+    <!-- ============================
+         1. HERO
+         ============================ -->
+    <section class="hero" id="accueil">
+        <div class="hero_content">
+            <p>COIFFURE . BIEN-ÊTRE . COULEUR</p>
+            <h1>Atelier Renard</h1>
+            <!--la barre de séparation-->
+            <div class="separateur"></div>
+            <img src="img/salon.jpg" alt="Image du salon de coiffure" class="hero_image">
+            <p>Un espace chaleureux au cœur de Namur, où chaque visite est un moment pour soi. Coupes, couleurs et soins dans une ambiance douce et moderne.</p>
+            <a href="#prestations" class="bouton-doré">DÉCOUVRIR NOS PRESTATIONS</a>    
+        </div>
+    </section>
+    <!-- ============================
+         2. Nos inconturnables
+         ============================ -->
+    <section class="incontournables" id="prestations">
+        <div class="incontournables_content">
+             <span class="ligne"></span>
+        <h2>Nos incontournables</h2>
+        <span class="ligne"></span>
+        </div>
+        <!-- Cartes des incontournables-->
+         <div class="carte">
+            <h3>COLORATIONS</h3>
+            <img src="img/hairdresser-ideas.jpg" alt="Image d'une coloration de cheveux">
+            </div>
+        <div class="carte">
+            <h3>PRODUITS & ACCESSOIRES</h3>
+            <img src="img/beauty-trends.jpg" alt="Image des produits de beauté et accessoires">
+        </div>
+        <div class="carte">
+            <h3>EXTENSIONS CAPILLAIRES</h3>
+            <img src="img/extensions-luxe.jpg" alt="Image des extensions capillaires">
+        </div>
+    </section>
+    <!-- ============================
+     Nos promesses
+        ============================ -->
+    <section class="promesses" id="apropos">
+        <div class="promesses_content">
+                <span class="ligne"></span>
+            <h2>Nos promesses</h2>
+            <span class="ligne"></span>
+            </div>
+        <div class="expertise">
+            <img src="img/icone-ciseaux.png" alt="Image d'une paire de ciseaux">
+            <h3>EXPERTISE</h3>
+            <p>Des coupes personnalisées adaptée à chaque visage et chaque style</p>
+        </div>
+        <div class="bien-etre">
+            <img src="img/icone-coeur.png" alt="Image d'un coeur">
+            <h3>BIEN-ÊTRE</h3>
+            <p>un moment de détente une atmosphère apaisante et accueillante</p>
+        </div>
+        <div class="qualité">
+            <img src="img/icone-etoile.png" alt="Image d'une étoile">
+            <h3>QUALITÉ</h3>
+            <p>Des produits professionnels soigneusement sélectionnés pour vos cheveux</p>
+        </div>
+    </section>
+    <!-- ============================
+     Notre Expertise
+        ============================ -->
+    <section class="expertise" id="prestations">
+        <div class="expertise_content">
+                <span class="ligne"></span>
+            <h2>Notre expertise</h2>
+            <span class="ligne"></span>
+            </div>
+            <div class="expertise_main">
+                <img src="img/salon-coiffeur.jpg" alt="Image des coiffeuses en action">
+            </div>
+            <div class="expertise_seconde">
+                <img src="img/couleur-Femme.jpg" alt="Image d'une coloration de cheveux">
+                <p>Coupes,brushing,colorations et soins profonds pour révéler votre éclat naturel</p> 
+                <img src="img/homme-barbier.jpg" alt="Image d'une coupe/brabe homme">
+                <p>Coupes modernes et tailles de barbe à l’ancienne</p>
+                <img src="img/salon-Enfant.png" alt=""Image d'une coupe pour enfant">
+                <p>Des coupes adaptées aux petits, dans une ambiance ludique et rassurante</p>
+            </div>
+    </section>
+    <!-- ============================
+     footer
+        ============================ -->
+        <footer id="contact">
+            <div class="footer_content">
+                <!--info contact-->
+                <div class="contact">
+                    <h3>INFOS PRATIQUES</h3>
+                    <p>Ouvert du mardi au samedi (9h-18h, samedi dès 8h30)</p>
+                    <p>Sophie Renard</p>
+                    <p>+32 10 41 60 59</p>
+                    <p>Rue de Bruxelles 22, 1300 Wavre.</p>
+                </div>
+            
+                <div class="reseaux">
+                <a href="#"><img src="img/salon-instagramme.jpg" alt="Logo Instagram"></a>
+                <a href="#"><img src="img/salon-Facebook.jpg" alt="Logo Facebook"></a>
+                <a href="#"><img src="img/salon-tiktok.jpg" alt="Logo TikTok"></a>
+                </div>
+                <p class="footer_logo">Atelier Renard</p>
+            </div>
+            <!--contact-->
+            <div class="contact_form">
+                <h3>CONTACT</h3>
+                <form>
+                    <label>Nom : <input type="text" name="nom"></label>
+                    <label>Prénom : <input type="text" name="prénom"></label>
+                    <label>E-mail : <input type="email" name="email"></label>
+                    <label>Message : <textarea name="message" required></textarea></label>
+                    <button type="submit" class="bouton-doré">ENVOYER</button>
+                </form>
+            </div>
+        </footer>
+    
+    </body>
+</html>

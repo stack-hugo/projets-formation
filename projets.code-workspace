@@ -17,7 +17,7 @@
       "path": "cours/html/examen-lba"
     },
     {
-      "name": "HTML-Mon site",
+      "name": "HTML-stage 2 — salon de coiffure",
       "path": "mon-site"
     },
     {
@@ -43,5 +43,6 @@
       "**/.git": true,
       "**/.claude": true,
     },
+    "liveServer.settings.multiRootWorkspaceName": "HTML-stage 2 — salon de coiffure",
   },
 }

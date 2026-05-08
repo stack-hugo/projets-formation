@@ -1,0 +1,31 @@
+
+
+
+
+.separateur {
+  width: 80px;
+  height: 2px;
+  background-color: #c9a87c;
+  margin: 20px auto;
+}
+
+
+
+
+.titre-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.ligne {
+  flex: 1;
+  height: 1px;
+  background-color: #c9a87c;
+}
+
+.titre-section h2 {
+  color: #c9a87c;
+  letter-spacing: 2px;
+  font-weight: 400;
+}
