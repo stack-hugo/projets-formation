@@ -35,7 +35,11 @@
     {
       "name": "PHP — Horaire",
       "path": "cours/PHP/exercice-horaire"
-    }
+    },
+      {
+      "name": "PHP — Remédiation",
+      "path": "PHP-remediation-projet"
+    },
   ],
   "settings": {
     "files.exclude": {
