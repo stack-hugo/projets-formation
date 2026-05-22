@@ -84,9 +84,9 @@ header {
 }
 /* Le logo */
 .logo {
-    font-family: 'Georgia', serif;
-    font-size: 22px;
-    font-weight: 400;
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 500;
     color: var(--couleur-texte-principale);
 }
 
@@ -99,10 +99,10 @@ header {
 
 /* Les liens du menu */
 .nav-list a {
-    font-size: 13px;
-    letter-spacing: 1.5px;
+    font-size: 20px;
+    font-weight: 300;
     color: var(--couleur-texte-principale);
-    transition: color 0.3s ease;    /* animation */
+    transition: color 0.3s ease;    /* animation de transition */
 }
 
 /* Effet quand la souris passe sur un lien */
@@ -117,185 +117,66 @@ header {
 
 
 /* ============================================
-   SIDEBAR MOBILE
-   ============================================ */
-
-/* Sidebar cachée hors écran par défaut */
-.sidebar {
-    position: fixed;            /* fixe par rapport à l'écran */
-    top: 0;
-    left: -300px;               /* placée hors écran à gauche */
-    width: 280px;
-    height: 100vh;              /* prend toute la hauteur */
-    background-color: var(--couleur-fond-principale);
-    padding: 30px;
-    transition: left 0.3s ease; /* animation de glissement */
-    z-index: 1000;              /* au-dessus de tout */
-}
-
-/* Bouton fermer */
-.sidebar_close {
-    font-size: 30px;
-    cursor: pointer;
-    display: block;
-    margin-bottom: 30px;
-}
-
-/* Logo dans la sidebar */
-.sidebar_logo {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-family: 'Georgia', serif;
-    font-size: 18px;
-    margin-bottom: 30px;
-}
-
-/* Liens de navigation dans la sidebar */
-.sidebar_nav ul {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-}
-
-.sidebar_nav a {
-    font-size: 16px;
-    letter-spacing: 1px;
-    transition: color 0.3s ease;
-}
-
-.sidebar_nav a:hover {
-    color: var(--couleur-doré);
-}
-
-/* Backdrop sombre (cachée par défaut) */
-.sidebar_backdrop {
-    display: none;
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-color: rgba(0, 0, 0, 0.5);
-    z-index: 999;               /* juste en dessous de la sidebar */
-}
-
-/* Quand le checkbox est COCHÉ : on ouvre la sidebar */
-.menu-toggle:checked ~ .sidebar {
-    left: 0;                    /* glisse à sa position visible */
-}
-
-.menu-toggle:checked ~ .sidebar_backdrop {
-    display: block;             /* affiche le voile sombre */
-}
-
-/* SUR DESKTOP : on cache complètement la sidebar */
-@media (min-width: 769px) {
-    .sidebar,
-    .sidebar_backdrop {
-        display: none !important;
-    }
-}
-
-
-/* ============================================
-   HEADER - Version MOBILE (≤ 768px)
-   ============================================ */
-@media (max-width: 768px) {
-
-    /* On CACHE le menu desktop */
-    .nav-list {
-        display: none;
-    }
-
-    /* On AFFICHE les actions mobile */
-    .header_mobile-actions {
-        display: flex;
-        align-items: center;
-        gap: 20px;
-    }
-
-    /* Le bouton "MENU ☰" */
-    .header_menu-btn {
-        display: flex;
-        align-items: center;
-        gap: 8px;
-        font-size: 13px;
-        letter-spacing: 1.5px;
-        color: var(--couleur-texte-principale);
-        cursor: pointer;  /* curseur changement */
-    }
-
-    /*  ☰ */
-    .burger {
-        font-size: 20px;
-    }
-
-    /* email */
-    .header_mail {
-        display: flex;
-        align-items: center;
-        color: var(--couleur-texte-principale);
-    }
-}
-
-
-/* ============================================
    HERO
    ============================================ */
 
-/* La section hero : on aère verticalement la section */
+/* La section hero */
 .hero {
     padding: 60px 0;
 }
 
-/* Le conteneur : flex column + centrage + gap entre les enfants */
+/* Le conteneur */
 .hero_content {
     display: flex;
     flex-direction: column;     /* empile les enfants verticalement */
     align-items: center;        /* centre horizontalement */
     text-align: center;
-    gap: 30px;                  /* espace ENTRE chaque enfant (au lieu de margin partout) */
+    gap: 30px;
 }
 
-/* Le petit texte du dessus : "COIFFURE . BIEN-ÊTRE . COULEUR" */
+/* "COIFFURE . BIEN-ÊTRE . COULEUR" */
 .hero_content > p:first-child {
     color: var(--couleur-doré);
-    letter-spacing: 4px;
-    font-size: 13px;
+    font-size: 25px;
+    letter-spacing: 3px;
+    max-width: 1000px;
 }
 
-/* Le grand titre "Atelier Renard" */
+/*  "Atelier Renard" */
 .hero h1 {
-    font-family: 'Georgia', serif;
+    font-family: 'Playfair Display', serif;
     font-size: 72px;
     font-weight: 400;
     line-height: 1.1;
 }
 
-/* L'image du salon : pleine largeur (edge to edge) avec hauteur limitée */
+/* L'image du salon */
 .hero_image {
     width: 100vw;                       /* 100% de la LARGEUR DE L'ÉCRAN */
     max-width: 100vw;
-    height: 450px;                      /* HAUTEUR FIXE = plus petite */
-    object-fit: cover;                  /* rogne l'image proprement */
-    margin-left: calc(50% - 50vw);
+    height: 600px;
+    object-fit: cover;
+    margin-left: calc(50% - 50vw);     /* décale l'image pour qu'elle déborde */
 }
 
 /* Le paragraphe descriptif */
 .hero_content > p:nth-of-type(2) {
-    max-width: 600px;
+    max-width: 950px;
     color: var(--couleur-texte-secondaire);
-    font-size: 15px;
+    font-size: 28px;
+    line-height: 1.5;
+    font-weight: 300;
 }
 
 /* Le bouton doré "DÉCOUVRIR NOS PRESTATIONS" */
 .bouton-doré {
     background-color: var(--couleur-cadre);
     color: var(--couleur-texte-cadre);
-    padding: 18px 40px;             /* uniquement ici, sur le bouton */
-    letter-spacing: 2px;
-    font-size: 13px;
+    padding: 18px 40px;
+    letter-spacing: 1px;
+    font-size: 23px;
+    font-weight: 300;
+    line-height: 1.4;
     display: inline-block;
     transition: background-color 0.3s ease;
 }
@@ -307,7 +188,7 @@ header {
 
 /*ligne de séparation en dessous du H1*/
 .separateur {
-  width: 80px;
+  width: 150px;
   height: 2px;
   background-color: #c9a87c;
   margin: 20px auto;
@@ -315,14 +196,17 @@ header {
 
 
 
-/* titres(h2) avec ligne de chaque côté*/
+/* titres(h2) avec lignes des 2 côtés - étendus à toute la largeur de la page */
 .titre-section,
 .incontournables_content,
 .promesses_content,
 .expertise_content {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 30px;
+  /* Étendre à toute la largeur de l'écran (edge to edge) */
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
 }
 
 .ligne {
@@ -331,14 +215,34 @@ header {
   background-color: var(--couleur-doré);
 }
 
+/* ====================================
+   Les lignes de séparations
+   ==================================== */
+
+/*  NOS INCONTOURNABLES (titre à gauche) */
+.incontournables_content .ligne:last-child {
+  flex: 2;
+}
+
+/* NOS PROMESSES (titre à droite) */
+.promesses_content .ligne:first-child {
+  flex: 2;
+}
+
+/* NOTRE EXPERTISE (titre à gauche) */
+.expertise_content .ligne:last-child {
+  flex: 2;
+}
+
 .titre-section h2,
 .incontournables_content h2,
 .promesses_content h2,
 .expertise_content h2 {
   color: var(--couleur-texte-secondaire);
-  letter-spacing: 3px;
-  font-weight: 400;
-  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 300;
+  font-size: 32px;
+  white-space: nowrap; /* empêche le titre de se casser sur plusieurs lignes */
 }
 
 
@@ -346,23 +250,22 @@ header {
    NOS INCONTOURNABLES
    ============================================ */
 
-/* Section : grille avec 3 colonnes pour les cartes */
+/* Section 3 colonnes */
 .incontournables {
-    padding: 80px 20px;
-    max-width: 1200px;
-    margin: 0 auto;
+    padding: 80px;
+    max-width: none;
     display: grid;
     grid-template-columns: repeat(3, 1fr);  /* 3 colonnes égales */
     column-gap: 40px;                       /* espace horizontal entre les cartes */
     row-gap: 60px;                          /* espace vertical entre le titre et les cartes */
 }
 
-/* Le titre prend toute la largeur (les 3 colonnes) */
+/* Le titre prend toute la largeur  */
 .incontournables_content {
-    grid-column: 1 / -1;                    /* du début à la fin = pleine largeur */
+    grid-column: 1 / -1;
 }
 
-/* Chaque carte : titre + image empilés */
+/* Chaque carte  */
 .carte {
     display: flex;
     flex-direction: column;
@@ -370,19 +273,19 @@ header {
     text-align: center;
 }
 
-/* Titre de la carte (COLORATIONS, etc.) */
+/* Titre de la carte  */
 .carte h3 {
     color: var(--couleur-doré);
-    letter-spacing: 3px;
     font-weight: 500;
-    font-size: 15px;
+    font-size: 25px;
 }
 
 /* Image de la carte */
 .carte img {
     width: 100%;
-    aspect-ratio: 3 / 4;                    /* toutes les images ont les mêmes proportions */
-    object-fit: cover;                      /* l'image remplit la zone sans déformation */
+    height: 650px;                          /* HAUTEUR FIXE = images plus petites */
+    object-fit: cover;
+    display: block;
 }
 
 
@@ -390,7 +293,7 @@ header {
    NOS PROMESSES
    ============================================ */
 
-/* Section : grille avec 3 colonnes */
+/* Section : 3 colonnes */
 .promesses {
     padding: 80px 20px;
     max-width: 1200px;
@@ -417,25 +320,25 @@ header {
 
 /* Icônes (ciseaux, cœur, étoile) */
 .promesses > div:not(.promesses_content) img {
-    width: 50px;
-    height: 50px;
+    width: 200px;
+    height: 215px;
     object-fit: contain;
 }
 
 /* Titres des promesses (EXPERTISE, BIEN-ÊTRE, QUALITÉ) */
 .promesses > div:not(.promesses_content) h3 {
     color: var(--couleur-doré);
-    letter-spacing: 3px;
     font-weight: 500;
-    font-size: 15px;
+    font-size: 25px;
 }
 
-/* Textes descriptifs */
+/* Textes secondaires */
 .promesses > div:not(.promesses_content) p {
     color: var(--couleur-texte-secondaire);
-    font-size: 14px;
+    font-size: 20px;
+    line-height: 1.35;
+    letter-spacing: 0.1px;
     max-width: 280px;
-    line-height: 1.6;
 }
 
 
@@ -443,91 +346,138 @@ header {
    NOTRE EXPERTISE
    ============================================ */
 
-/* Section : 2 colonnes (image principale | bloc secondaire) */
+/* Section : 2 colonnes */
 section.expertise {
-    padding: 80px 20px;
-    max-width: 1200px;
-    margin: 0 auto;
+    padding: 70px 80px 60px;           /* un peu d'air avant le footer */
+    max-width: none;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    column-gap: 30px;
+    column-gap: 30px;                   /* espace entre image principale et les 3 paires */
     row-gap: 60px;
 }
 
-/* Le titre prend toute la largeur (les 2 colonnes) */
+/* Le titre prend toute la largeur */
 .expertise_content {
     grid-column: 1 / -1;
 }
 
-/* L'image principale (à gauche, grande) */
+/* L'image principale - HAUTEUR FIXE qui matche le bloc droit */
 .expertise_main {
-    height: 100%;
+    height: 660px;                      /* 3 lignes × 200px + 2 gaps × 30px = 660px */
 }
 
 .expertise_main img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    display: block;
 }
 
-/* Le bloc à droite : grille 2 colonnes pour les paires image/texte */
+/* Le bloc secondaire : 3 lignes de 200px avec espacement uniforme */
 .expertise_seconde {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    grid-auto-rows: 180px;
-    gap: 15px;
-    overflow: hidden;               /* empêche tout débordement */
+    grid-auto-rows: 200px;
+    gap: 30px;                          /* espace UNIFORME entre tous les blocs */
 }
 
 /* Les images du bloc secondaire */
 .expertise_seconde img {
     width: 100%;
-    height: 180px;                  /* HAUTEUR EXPLICITE et FIXE */
-    max-height: 180px;              /* sécurité supplémentaire */
+    height: 200px;
     object-fit: cover;
     display: block;
 }
 
-/* Les textes du bloc secondaire : fond beige + texte blanc */
+/* Les textes du bloc secondaire - INTERACTIFS au survol */
 .expertise_seconde p {
     background-color: var(--couleur-cadre);
     color: var(--couleur-texte-cadre);
-    height: 180px;                  /* même hauteur que les images */
-    padding: 20px;
+    height: 200px;
+    padding: 25px;
     text-align: center;
-    font-size: 13px;
-    line-height: 1.6;
+    font-size: 20px;
+    line-height: 1.4;
     letter-spacing: 0.5px;
     display: flex;
     align-items: center;
     justify-content: center;
+
+    /* Pour l'effet interactif */
+    position: relative;
+    overflow: hidden;               /* cache le bouton hors champ */
+    cursor: pointer;
+    transition: all 0.4s ease;      /* animation douce */
 }
 
+/* Le BOUTON qui apparaît au survol */
+.expertise_seconde p::after {
+    content: "EN SAVOIR PLUS";      /* texte par défaut (surchargé ci-dessous) */
+    position: absolute;
+    bottom: -50px;                  /* CACHÉ sous le texte */
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 10px 25px;
+    background-color: var(--couleur-texte-cadre);
+    color: var(--couleur-cadre);
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: bottom 0.4s ease;
+}
+
+/* TEXTE différent pour chaque carte */
+.expertise_seconde p:nth-of-type(1)::after {
+    content: "COUPE FEMME";
+}
+
+.expertise_seconde p:nth-of-type(2)::after {
+    content: "COUPE HOMME";
+}
+
+.expertise_seconde p:nth-of-type(3)::after {
+    content: "COUPE ENFANT";
+}
+
+/* la carte se releve */
+.expertise_seconde p:hover {
+    transform: translateY(-10px);
+    background-color: var(--couleur-coupdesouris);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    align-items: flex-start;
+}
+
+/* Le bouton glisse vers le haut au survol */
+.expertise_seconde p:hover::after {
+    bottom: 25px;
+}
 
 /* ============================================
    FOOTER
    ============================================ */
 
 footer {
-    background-color: #2C2520;          /* fond brun foncé */
-    color: var(--couleur-texte-cadre);  /* texte blanc */
-    padding: 80px 60px;
+    background-color: #2C2520;
+    color: var(--couleur-texte-cadre);
+    padding: 80px;
+    max-width: none;
     display: grid;
-    grid-template-columns: 1fr 1fr;     /* 2 colonnes : infos | formulaire */
+    grid-template-columns: 1fr 1fr;
     column-gap: 80px;
 }
 
 /* Titres "INFOS PRATIQUES" et "CONTACT" */
 footer h3 {
     color: var(--couleur-texte-cadre);
-    font-size: 18px;
-    font-weight: 500;
-    letter-spacing: 3px;
+    font-size: 32px;
+    font-weight: 400;
+   line-height: 1.5;
     margin-bottom: 40px;
 }
 
 
-/* ===== COLONNE GAUCHE : Infos + socials + logo ===== */
+/* =====colonne de gauche: info ===== */
 
 .footer_content {
     display: flex;
@@ -544,11 +494,12 @@ footer h3 {
 
 .contact p {
     color: var(--couleur-texte-cadre);
-    font-size: 14px;
-    line-height: 1.5;
+    font-size: 20px;
+    line-height: 1.3;
+    font-weight: 300;
 }
 
-/* Réseaux sociaux : icônes côte à côte */
+/* Réseaux sociaux */
 .reseaux {
     display: flex;
     gap: 12px;
@@ -560,15 +511,15 @@ footer h3 {
     border-radius: 50%;     /* cercles parfaits */
 }
 
-/* Logo "Atelier Renard" en bas du footer */
+/* Logo "Atelier Renard" */
 .footer_logo {
-    font-family: 'Georgia', serif;
-    font-size: 22px;
-    font-weight: 400;
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 500;
 }
 
 
-/* ===== COLONNE DROITE : Formulaire ===== */
+/* ===== colonne de droite: formulaire ===== */
 
 .contact_form form {
     display: grid;
@@ -583,10 +534,12 @@ footer h3 {
     flex-direction: column;
     gap: 10px;
     color: var(--couleur-texte-cadre);
-    font-size: 14px;
+    font-size: 20px;
+    line-height: 1.5;
+    font-weight: 300;
 }
 
-/* Les champs input et textarea : juste une ligne en bas */
+/* Les champs input et textarea */
 .contact_form input,
 .contact_form textarea {
     background-color: transparent;
@@ -594,19 +547,21 @@ footer h3 {
     border-bottom: 1px solid var(--couleur-texte-cadre);
     color: var(--couleur-texte-cadre);
     padding: 8px 0;
-    font-size: 14px;
+    font-size: 20px;
+    line-height: 1.5;
+    font-weight: 300;
 }
 
-/* Quand on clique dans le champ : ligne dorée */
+/* Quand on clique dans le champ */
 .contact_form input:focus,
 .contact_form textarea:focus {
     outline: none;
     border-bottom-color: var(--couleur-doré);
 }
 
-/* E-mail et Message prennent toute la largeur (2 colonnes) */
-.contact_form label:nth-of-type(3),    /* E-mail */
-.contact_form label:nth-of-type(4) {   /* Message */
+/* E-mail et Message prennent toute la largeur  */
+.contact_form label:nth-of-type(3),
+.contact_form label:nth-of-type(4) {
     grid-column: 1 / -1;
 }
 
@@ -617,16 +572,16 @@ footer h3 {
     font-family: inherit;
 }
 
-/* Bouton ENVOYER : transparent avec bordure dorée (override) */
+/* Bouton ENVOYER */
 .contact_form .bouton-doré {
     grid-column: 1 / -1;
-    justify-self: start;        /* aligné à gauche */
+    justify-self: start;
     background-color: transparent;
     color: var(--couleur-doré);
     border: 1px solid var(--couleur-doré);
     padding: 15px 50px;
-    font-size: 13px;
-    letter-spacing: 2px;
+    font-size: 20px;
+    font-weight: 500;
     cursor: pointer;
     transition: all 0.3s ease;
 }
@@ -635,3 +590,237 @@ footer h3 {
     background-color: var(--couleur-doré);
     color: var(--couleur-texte-cadre);
 }
+
+
+/* ============================================
+   SIDEBAR MOBILE
+   ============================================ */
+
+/* Sidebar cachée hors écran */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: -300px;
+    width: 280px;
+    height: 100vh;
+    background-color: var(--couleur-fond-principale);
+    padding: 30px;
+    transition: left 0.3s ease;
+    z-index: 10;                /* sidebar au-dessus du backdrop */
+}
+
+/* Bouton fermer */
+.sidebar_close {
+    font-size: 30px;
+    cursor: pointer;
+    display: block;
+    margin-bottom: 30px;
+}
+
+/* Logo dans la sidebar */
+.sidebar_logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Liens de navigation dans la sidebar */
+.sidebar_nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.sidebar_nav a {
+    font-size: 16px;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+}
+
+.sidebar_nav a:hover {
+    color: var(--couleur-doré);
+}
+
+/* Backdrop sombre  */
+.sidebar_backdrop {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 9;                 /* en dessous de la sidebar (qui est à 10) */
+}
+
+/* Quand le checkbox est COCHÉ : on ouvre la sidebar */
+.menu-toggle:checked ~ .sidebar {
+    left: 0;
+}
+
+.menu-toggle:checked ~ .sidebar_backdrop {
+    display: block;
+}
+
+/* SUR DESKTOP : on cache complètement la sidebar */
+@media (min-width: 769px) {
+    .sidebar,
+    .sidebar_backdrop {
+        display: none !important;
+    }
+}
+
+
+/* ============================================
+   HEADER - Version MOBILE (≤ 768px)
+   ============================================ */
+@media (max-width: 768px) {
+
+    /* Le HEADER  : logo , menu  */
+    header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 20px 30px;
+    }
+
+    /* On CACHE le menu desktop */
+    .nav-list {
+        display: none;
+    }
+
+    /* On AFFICHE les actions du menu */
+    .header_mobile-actions {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+
+    /* Le bouton "menu burger" */
+    .header_menu-btn {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 13px;
+        letter-spacing: 1.5px;
+        color: var(--couleur-texte-principale);
+        cursor: pointer;
+    }
+
+    /* le menu burger */
+    .burger {
+        font-size: 20px;
+    }
+
+    /* email */
+    .header_mail {
+        display: flex;
+        align-items: center;
+        color: var(--couleur-texte-principale);
+    }
+
+    /* ===== HERO => tailles réduites ===== */
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero_image {
+        height: 300px;
+    }
+
+    .hero_content > p:nth-of-type(2) {
+        font-size: 16px;
+        padding: 0 20px;
+    }
+
+    /* ===== TITRES DES SECTIONS sur mobile ===== */
+    .titre-section h2,
+    .incontournables_content h2,
+    .promesses_content h2,
+    .expertise_content h2 {
+        font-size: 18px;
+        white-space: normal;
+    }
+
+    /* ===== NOS INCONTOURNABLES => 1 colonne sur mobile ===== */
+    .incontournables {
+        grid-template-columns: 1fr;
+        padding: 50px 30px;
+        row-gap: 40px;
+    }
+
+    .carte img {
+        height: 350px;
+    }
+
+    /* ===== NOS PROMESSES => 1 colonne sur mobile ===== */
+    .promesses {
+        grid-template-columns: 1fr;
+        padding: 50px 30px;
+        row-gap: 40px;
+    }
+
+    /* ===== NOTRE EXPERTISE => tout empilé ===== */
+    section.expertise {
+        grid-template-columns: 1fr;
+        padding: 50px 30px;
+        row-gap: 30px;
+    }
+
+    .expertise_main {
+        height: 350px;
+
+    .expertise_seconde {
+        grid-template-columns: 1fr;
+        grid-auto-rows: auto;
+        gap: 20px;
+    }
+
+    .expertise_seconde img {
+        width: 100%;
+        height: 250px;
+    }
+
+    .expertise_seconde p {
+        height: auto;
+        min-height: 150px;
+        font-size: 16px;
+        padding: 30px 20px;
+    }
+
+    /* ===== FOOTER => 1 SEULE COLONNE sur mobile ===== */
+    footer {
+        grid-template-columns: 1fr;
+        row-gap: 50px;
+        padding: 50px 30px;
+    }
+
+    /* Titres "INFOS PRATIQUES" et "CONTACT" => plus petits */
+    footer h3 {
+        font-size: 22px;
+        margin-bottom: 25px;
+    }
+
+    /* Le formulaire => Nom et Prénom empilés*/
+    .contact_form form {
+        grid-template-columns: 1fr;
+        row-gap: 25px;
+    }
+
+    /* texte formulaire => Réduction des tailles */
+    .contact_form label,
+    .contact_form input,
+    .contact_form textarea {
+        font-size: 16px;
+    }
+
+    .contact_form .bouton-doré {
+        font-size: 16px;
+        padding: 12px 35px;
+    }
+}
+}
+
