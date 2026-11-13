@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atelier Renard - Prestations</title>
+    <link href="https://fonts.googleapis.com/css2?family=inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" hidden>
+    <!-- =========================
+        Header
+        ==========================-->
+    <header>
+        <nav class="header_nav">
+            <div class="logo">Atelier Renard</div>
+            <!-- Navigation desktop -->
+            <ul class="nav-list">
+                <li><a href="index.html">ACCUEIL</a></li>
+                <li><a href="prestations.html" class="active">PRESTATIONS</a></li>
+                <li><a href="index.html#apropos">À PROPOS</a></li>
+                <li><a href="index.html#contact">CONTACT</a></li>
+            </ul>
+        </nav>
+        <!-- Navigation mobile -->
+        <div class="header_mobile-actions">
+            <a href="index.html#contact" class="header_mail">
+                <svg width="20" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                    <path d="M3 7l9 6 9-6" />
+                </svg>
+            </a>
+            <label for="menu-toggle" class="header_menu-btn">
+                MENU <span class="burger">☰</span>
+            </label>
+        </div>
+    </header>
+
+    <!-- ========================
+         SIDEBAR MOBILE
+         ========================-->
+    <aside class="sidebar">
+        <label for="menu-toggle" class="sidebar_close" aria-label="Fermer le menu">×</label>
+
+        <a href="index.html" class="sidebar_logo">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2L2 7h20L12 2zM2 7v13h20V7M5 10h14M5 14h14" />
+            </svg>
+            Atelier Renard
+        </a>
+
+        <nav class="sidebar_nav">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="prestations.html">Prestations</a></li>
+                <li><a href="index.html#apropos">À propos</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </aside>
+    <!-- Backdrop sombre derrière la sidebar -->
+    <label for="menu-toggle" class="sidebar_backdrop" aria-hidden="true"></label>
+
+    <!-- ============================
+         PRESTATIONS - TITRE
+         ============================ -->
+    <section class="prestations-page">
+        <!-- Sur-titre + Titre principal -->
+        <div class="prestations-titre">
+            <p class="prestations-surtitre">NOS PRESTATIONS</p>
+            <h1>Tarifs & Services</h1>
+        </div>
+
+        <!-- Onglets de navigation -->
+        <div class="prestations-onglets">
+            <a href="#femmes" class="onglet active">Femmes</a>
+            <a href="#hommes" class="onglet">Hommes</a>
+            <a href="#enfants" class="onglet">Enfants</a>
+            <a href="#extra" class="onglet">Extra +</a>
+        </div>
+
+        <!-- Contenu pour Femmes -->
+        <div class="prestations-contenu" id="femmes">
+            <!-- Image à gauche -->
+            <div class="prestations-image">
+                <img src="img/Tarif-femme.jpg" alt="Coupes femmes">
+            </div>
+
+            <!-- Liste de tarifs femmes à droite -->
+            <div class="prestations-tarifs">
+                <h3>FEMMES</h3>
+
+                <div class="tarif-item">
+                    <p>Coupes, colorations, balayages et soins </p>
+                    <span class="prix">75€</span>
+                </div>
+
+                <div class="tarif-item">
+                    <p>Mèches / Balayage</p>
+                    <span class="prix">25€</span>
+                </div>
+
+                <div class="tarif-item">
+                    <p>Brushing seul</p>
+                    <span class="prix">45€</span>
+                </div>
+
+                <div class="tarif-item">
+                    <p>Coupe+Brushing</p>
+                    <span class="prix">60€</span>
+                </div>
+
+                <div class="tarif-item">
+                    <p>Chignon/Coiffure évènement</p>
+                    <span class="prix">30€</span>
+                </div>
+
+                <div class="tarif-item">
+                    <p>Coloration complète</p>
+                    <span class="prix">65€</span>
+                </div>
+
+                <div class="tarif-item">
+                    <p>Soin profond</p>
+                    <span class="prix">20€</span>
+                </div>
+            </div>
+        </div>
+        <!-- Contenu pour Hommes -->
+        <div class="prestations-contenu" id="hommes">
+            <!-- Image à gauche -->
+            <div class="prestations-image">
+                <img src="img/Tarif-homme.jpg" alt="Coupes hommes">
+            </div>
+
+            <!-- Liste de tarifs homme à droite -->
+            <div class="prestations-tarifs">
+                <h3>HOMMES</h3>
+
+                <div class="tarif-item">
+                    <p>Coupe homme</p>
+                    <span class="prix">30€</span>
+                </div>
+                <div class="tarif-item">
+                    <p>Coupe + Barbe</p>
+                    <span class="prix">45€</span>
+                </div>
+                <div class="tarif-item">
+                    <p>Taillage de barbe</p>
+                    <span class="prix">20€</span>
+                </div>
+                <div class="tarif-item">
+                    <p>Coloration cheveux</p>
+                    <span class="prix">40€</span>
+                </div>
+                <div class="tarif-item">
+                    <p>Coloration barbe</p>
+                    <span class="prix">25€</span>
+                </div>
+                <div class="tarif-item">
+                    <p>Soin profond</p>
+                    <span class="prix">20€</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contenu pour Enfants -->
+        <div class="prestations-contenu" id="enfants">
+            <!-- Image à gauche -->
+            <div class="prestations-image">
+                <img src="img/salon-Enfant.png" alt="Coupes enfants">
+            </div>
+
+            <!-- Liste de tarifs enfants à droite -->
+            <div class="prestations-tarifs">
+                <h3>ENFANTS</h3>
+
+                <div class="tarif-item">
+                    <p>Coupe enfant (-12 ans)</p>
+                    <span class="prix">20€</span>
+                </div>
+                <div class="tarif-item">
+                    <p>Coupe ado (12-18 ans)</p>
+                    <span class="prix">25€</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contenu pour Extra + -->
+        <div class="prestations-contenu" id="extra">
+            <!-- Image à gauche -->
+            <div class="prestations-image">
+                <img src="img/Tarif-extra.jpg" alt="Prestations extra">
+            </div>
+
+            <!-- Liste de tarifs extra à droite -->
+            <div class="prestations-tarifs">
+                <h3>EXTRA +</h3>
+
+                <div class="tarif-item">
+                    <p>Retouche couleur</p>
+                    <span class="prix">30€</span>
+                </div>
+                <div class="tarif-item">
+                    <p>Coupe rapide</p>
+                    <span class="prix">15€</span>
+                </div>
+                <div class="tarif-item">
+                    <p>Conseil personnalisé</p>
+                    <span class="prix">Gratuit</span>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+ <!-- ============================
+     footer
+        ============================ -->
+        <footer id="contact">
+            <div class="footer_content">
+                <!--info contact-->
+                <div class="contact">
+                    <h3>INFOS PRATIQUES</h3>
+                    <p>Ouvert du mardi au samedi (9h-18h, samedi dès 8h30)</p>
+                    <p>Sophie Renard</p>
+                    <p>+32 10 41 60 59</p>
+                    <p>Rue de Bruxelles 22, 1300 Wavre.</p>
+                </div>
+
+                <div class="reseaux">
+                    <a href="#"><img src="img/salon-instagramme.jpg" alt="Logo Instagram"></a>
+                    <a href="#"><img src="img/salon-Facebook.jpg" alt="Logo Facebook"></a>
+                    <a href="#"><img src="img/salon-tiktok.jpg" alt="Logo TikTok"></a>
+                </div>
+                <p class="footer_logo">Atelier Renard</p>
+            </div>
+            <!--contact-->
+            <div class="contact_form">
+                <h3>CONTACT</h3>
+                <form>
+                    <label>Nom : <input type="text" name="nom"></label>
+                    <label>Prénom : <input type="text" name="prenom"></label>
+                    <label>E-mail : <input type="email" name="email"></label>
+                    <label>Message : <textarea name="message" required></textarea></label>
+                    <button type="submit" class="bouton-doré">ENVOYER</button>
+                </form>
+            </div>
+        </footer>
+
+    <!-- Le script qui gère les onglets -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -903,3 +903,281 @@ footer h3 {
     }
   }
 }
+
+
+/* ============================================
+   PAGE PRESTATIONS - Exemple section Femme
+   ============================================ */
+
+/* ========== 1. LE GRAND CONTENEUR (toute la section) ==========
+   On veut empiler verticalement : titre → onglets → contenus
+   → flex-direction: column */
+.prestations-page {
+  display: flex;              /* on active flexbox */
+  flex-direction: column;     /* empile verticalement */
+  align-items: center;        /* centre horizontalement */
+  gap: 60px;                  /* espace entre les gros blocs (titre, onglets, contenu) */
+  padding: 100px 80px;        /* un peu + d'espace en haut/bas (avant 80) */
+}
+
+
+/* ========== 2. LE BLOC TITRE (sur-titre + grand titre) ==========
+   On empile aussi verticalement : sur-titre PUIS titre */
+.prestations-titre {
+  display: flex;
+  flex-direction: column;
+  align-items: center;        /* centre horizontalement */
+  gap: 30px;                  /* espace entre "NOS PRESTATIONS" et "Tarifs & Services" */
+  text-align: center;
+}
+
+/* Le petit texte doré "NOS PRESTATIONS" */
+.prestations-surtitre {
+  color: var(--couleur-doré); /* couleur dorée */
+  font-size: 20px;
+  letter-spacing: 3px;        /* lettres écartées = élégant */
+  font-weight: 500;
+}
+
+/* Le gros titre "Tarifs & Services" */
+.prestations-titre h1 {
+  font-family: 'Playfair Display', serif;   /* police élégante (serif) */
+  font-size: 72px;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+
+/* ========== 3. LES ONGLETS (Femmes / Hommes / Enfants / Extra+) ==========
+   4 éléments côte à côte → flex (row par défaut) */
+.prestations-onglets {
+  display: flex;
+  justify-content: center;                            /* centre les onglets */
+  gap: 100px;                                          /* espace entre onglets */
+  width: 100vw;                                        /* PLEINE LARGEUR de l'écran */
+  margin-left: calc(50% - 50vw);                       /* déborde sur les côtés */
+  padding-bottom: 15px;                                /* espace avant la ligne du bas */
+  border-bottom: 1px solid var(--couleur-bordure);     /* MÊME couleur que la ligne du header */
+}
+
+/* Chaque onglet */
+.onglet {
+  font-size: 24px;
+  font-weight: 300;
+  padding: 0 30px;
+  position: relative;                                  /* pour le trait en dessous (::after) */
+  transition: color 0.3s ease;                         /* anim douce au survol */
+}
+
+.onglet:hover {
+  color: var(--couleur-doré);
+}
+
+/* L'onglet ACTIF (celui où tu es) */
+.onglet.active {
+  font-weight: 500;                                    /* plus gras */
+}
+
+/* Le PETIT TRAIT en dessous de l'onglet actif */
+.onglet.active::after {
+  content: '';                                         /* obligatoire pour ::after */
+  position: absolute;
+  bottom: -16px;                                       /* sous l'onglet */
+  left: 0;
+  right: 0;
+  height: 2px;                                         /* épaisseur */
+  background-color: var(--couleur-coupdesouris);       /* couleur dorée foncée */
+}
+
+
+/* ========== 4. LE CONTENU D'UNE SECTION (image + tarifs) ==========
+   2 colonnes → GRID ! (image à gauche, tarifs à droite)
+   align-items: center → tarifs centrés VERTICALEMENT à côté de l'image */
+.prestations-contenu {
+  display: grid;
+  grid-template-columns: 1fr 1fr;                      /* 2 colonnes égales (50/50) */
+  gap: 80px;                                            /* espace entre image et tarifs */
+  width: 100%;
+  align-items: center;                                  /* centre les tarifs verticalement */
+}
+
+/* L'image à gauche */
+.prestations-image {
+  max-height: 700px;                                    /* taille normale */
+}
+
+.prestations-image img {
+  width: 100%;
+  height: 100%;
+  max-height: 700px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+
+/* ========== 5. LA LISTE DES TARIFS (à droite) ==========
+   gap: 25px → espacement CONSTANT entre les tarifs (pas étalé) */
+.prestations-tarifs {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;                                            /* espace CONSTANT entre prix */
+  padding-right: 30px;                                  /* aligne avec header/footer */
+}
+
+/* Le titre "FEMMES" */
+.prestations-tarifs h3 {
+  color: var(--couleur-doré);
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  padding-bottom: 10px;                                 /* espace avant le trait */
+  border-bottom: 1px solid var(--couleur-doré);         /* trait dessous */
+  width: fit-content;                                   /* le trait fait la largeur du texte */
+}
+
+
+/* ========== 6. CHAQUE LIGNE DE TARIF (description + prix) ==========
+   Description à gauche, prix à droite → flex row
+   + ligne en pointillés entre les deux pour bien associer */
+.tarif-item {
+  display: flex;
+  align-items: end;                                     /* aligne en bas (pour la ligne pointillée) */
+  gap: 10px;                                            /* petit espace */
+  padding-bottom: 15px;                                 /* espace en bas pour aérer */
+}
+
+/* La description */
+.tarif-item p {
+  color: var(--couleur-texte-secondaire);
+  font-size: 18px;
+  line-height: 1.4;
+  font-weight: 300;
+}
+
+/* La LIGNE POINTILLÉE entre description et prix (avec ::after sur le p) */
+.tarif-item p::after {
+  content: "";
+  flex: 1;                                              /* prend tout l'espace dispo */
+  border-bottom: 2px dotted var(--couleur-bordure);     /* ligne en pointillés */
+  margin-left: 10px;
+  margin-bottom: 5px;
+}
+
+/* On rend le p flex pour pouvoir mettre le ::after en ligne */
+.tarif-item p {
+  display: flex;
+  align-items: end;
+  flex: 1;
+}
+
+/* Le prix */
+.tarif-item .prix {
+  color: var(--couleur-texte-secondaire);
+  font-size: 20px;
+  font-weight: 400;
+  flex-shrink: 0;                                       /* le prix ne se rétrécit jamais */
+}
+
+
+/* ========== 7. SYSTÈME D'ONGLETS ==========
+   Par défaut, on CACHE toutes les sections.
+   JavaScript va afficher uniquement celle qu'on clique. */
+.prestations-contenu {
+  display: none;
+}
+
+/* Femmes est affiché par défaut au chargement */
+#femmes {
+  display: grid;
+}
+
+
+/* ========== 8. ANIMATION D'APPARITION ==========
+   Quand une section devient visible, chaque élément apparait avec un délai */
+
+/* L'animation : invisible + décalé vers le bas, puis visible et à sa place */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* ============================================
+   ANIMATIONS PAGE D'ACCUEIL
+   ============================================ */
+
+/* ========== HERO : animation au CHARGEMENT en cascade ========== */
+.hero_content > * {
+  opacity: 0;                                       /* invisible au départ */
+  animation: fadeInUp 0.8s ease forwards;           /* animation qui dure 0.8s */
+}
+
+/* Délais en cascade : chaque élément apparait après le précédent */
+.hero_content > *:nth-child(1) { animation-delay: 0.1s; }   /* "COIFFURE..." */
+.hero_content > *:nth-child(2) { animation-delay: 0.3s; }   /* "Atelier Renard" */
+.hero_content > *:nth-child(3) { animation-delay: 0.5s; }   /* séparateur */
+.hero_content > *:nth-child(4) { animation-delay: 0.7s; }   /* image */
+.hero_content > *:nth-child(5) { animation-delay: 0.9s; }   /* paragraphe */
+.hero_content > *:nth-child(6) { animation-delay: 1.1s; }   /* bouton */
+
+
+/* ========== AUTRES SECTIONS : animation au SCROLL ==========
+   Le JS ajoute .scroll-animate (état initial invisible)
+   puis ajoute .visible quand l'élément entre dans l'écran */
+.scroll-animate {
+  opacity: 0;                                       /* invisible au départ */
+  transform: translateY(40px);                      /* décalé vers le bas */
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* Quand JS ajoute .visible : on revient à la normale */
+.scroll-animate.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Les éléments DANS une section .animate commencent invisibles */
+.prestations-contenu.animate .prestations-image,
+.prestations-contenu.animate .prestations-tarifs h3,
+.prestations-contenu.animate .tarif-item {
+  opacity: 0;                                       /* invisible au départ */
+  animation: fadeInUp 0.6s ease forwards;           /* anim qui dure 0.6s */
+}
+
+/* Délais CASCADÉS : chaque élément apparait après le précédent */
+.prestations-contenu.animate .prestations-image {
+  animation-delay: 0s;                              /* 1er : tout de suite */
+}
+
+.prestations-contenu.animate .prestations-tarifs h3 {
+  animation-delay: 0.2s;                            /* 2ème : 0.2s après */
+}
+
+/* Chaque tarif arrive l'un après l'autre */
+.prestations-contenu.animate .tarif-item:nth-of-type(1) {
+  animation-delay: 0.3s;
+}
+.prestations-contenu.animate .tarif-item:nth-of-type(2) {
+  animation-delay: 0.4s;
+}
+.prestations-contenu.animate .tarif-item:nth-of-type(3) {
+  animation-delay: 0.5s;
+}
+.prestations-contenu.animate .tarif-item:nth-of-type(4) {
+  animation-delay: 0.6s;
+}
+.prestations-contenu.animate .tarif-item:nth-of-type(5) {
+  animation-delay: 0.7s;
+}
+.prestations-contenu.animate .tarif-item:nth-of-type(6) {
+  animation-delay: 0.8s;
+}
+.prestations-contenu.animate .tarif-item:nth-of-type(7) {
+  animation-delay: 0.9s;
+}
