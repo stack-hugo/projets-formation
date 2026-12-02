@@ -1,33 +1,43 @@
-# Mes projets
+# Mes projets de formation
 
-Sommaire de tous mes projets pour les retrouver facilement.
+Ici, je regroupe ce que j'ai codé pendant ma formation de développeur web à l'IFAPME : les exercices de cours, les sites faits en stage et mes petits projets PHP.
+Les projets sont rangés du plus abouti au plus simple.
 
-> Astuce : double-clique sur **`projets.code-workspace`** pour ouvrir tous les projets bien rangés dans VS Code.
+## Sites réalisés en stage
+
+| Projet | Ce que c'est | Technos |
+| --- | --- | --- |
+| [Atelier Renard](stage/stage-site2/) | Site vitrine avec une page d'accueil et une page de prestations | HTML, CSS, JavaScript |
+| [PlayStation VR2](stage/stage-site1/) | Site de présentation avec une page jeux et une page de commande | HTML, CSS |
+
+## Projets PHP et bases de données
+
+| Projet | Ce que c'est | Technos |
+| --- | --- | --- |
+| [Bibliothèque](exePHP/) | Gestion de livres avec une base MySQL et une page de connexion (mots de passe chiffrés) | PHP, MySQL, PDO |
+| [Jeu du pendu](cours/PHP/exercice-pendu/) | Le jeu complet, avec un dictionnaire de mots et un score enregistré | PHP |
+| [Remédiation PHP](PHP-remediation-projet/) | Lecture, ajout et modification d'articles en base avec des requêtes préparées | PHP, MySQL, PDO |
+| [Horaire](cours/PHP/exercice-horaire/) | Petit exercice sur les dates et les horaires | PHP |
+
+## Front-end
+
+| Projet | Ce que c'est | Technos |
+| --- | --- | --- |
+| [Portfolio](cv/) | Mon site personnel : présentation, projets, CV et contact | HTML, CSS, JavaScript |
+| [HM Insight](cours/html/examen-lba/) | Page refaite à partir d'une maquette Figma (examen) | HTML, CSS |
+| [Todo-list](cours/javascript/todo-list/) | Une liste de tâches : ajouter, cocher, supprimer | HTML, CSS, JavaScript |
+| [Séjour](cours/html/sejour/) | Page de présentation d'un lieu de séjour | HTML, CSS |
+| [Exercices JavaScript](cours/javascript/exercices-basiques/) | Exercices sur les tableaux et la création d'éléments dans la page | JavaScript |
+
+## Mon projet principal
+
+Mon plus gros projet est sur un dépôt à part : **[Degueldre Sport](https://github.com/stack-hugo/Degueldre-sport)**, une application Symfony de réservation de cours de sport.
+
+## Lancer les projets
+
+- Les projets HTML, CSS et JavaScript s'ouvrent directement dans le navigateur.
+- Les projets PHP ont besoin d'un serveur local comme MAMP, et d'une base MySQL pour ceux qui en utilisent une.
 
 ---
 
-## Cours
-
-### HTML / CSS
-- [Séjour](cours/html/sejour/sejour.html) — Page sur un séjour
-- [Examen LBA](cours/html/examen-lba/figma.html) — Recréation depuis un Figma
-
-### JavaScript
-- [Todo-list](cours/javascript/todo-list/index.html) — Gestionnaire de tâches
-- [Exercices basiques](cours/javascript/exercices-basiques/) — Tableaux + création d'éléments DOM
-
-### PHP
-- [Jeu du pendu](cours/PHP/exercice-pendu/pendu.php) — Jeu complet avec score
-- [Horaire](cours/PHP/exercice-horaire/horaire.php) — Exercice horaire
-
----
-
-## Stage
-
-- [Page web 1](stage/page-web-1/index.html) — Site avec page d'accueil, jeux, page commande
-
----
-
-## Stack utilisée
-
-HTML · CSS · JavaScript · PHP
+Hugo Degueldre · hugodegueldre03@gmail.com
