@@ -7,7 +7,7 @@ Les projets sont rangés du plus abouti au plus simple.
 
 | Projet | Ce que c'est | Technos |
 | --- | --- | --- |
-| [Atelier Renard](stage/stage-site2/) | Site vitrine avec une page d'accueil et une page de prestations | HTML, CSS, JavaScript |
+| [Atelier Renard](stage/stage-site2/) | Site vitrine d'un salon de coiffure à Namur : menu mobile et onglets de prestations en JavaScript | HTML, CSS, JavaScript |
 | [PlayStation VR2](stage/stage-site1/) | Site de présentation avec une page jeux et une page de commande | HTML, CSS |
 
 ## Projets PHP et bases de données
@@ -25,7 +25,7 @@ Les projets sont rangés du plus abouti au plus simple.
 | --- | --- | --- |
 | [Portfolio](cv/) | Mon site personnel : présentation, projets, CV et contact | HTML, CSS, JavaScript |
 | [HM Insight](cours/html/examen-lba/) | Page refaite à partir d'une maquette Figma (examen) | HTML, CSS |
-| [Todo-list](cours/javascript/todo-list/) | Une liste de tâches : ajouter, cocher, supprimer | HTML, CSS, JavaScript |
+| [Todo-list](cours/javascript/todo-list/) | Liste de tâches : ajout, modification, recherche et tri, sauvegarde dans le navigateur (localStorage) | HTML, CSS, JavaScript |
 | [Séjour](cours/html/sejour/) | Page de présentation d'un lieu de séjour | HTML, CSS |
 | [Exercices JavaScript](cours/javascript/exercices-basiques/) | Exercices sur les tableaux et la création d'éléments dans la page | JavaScript |
 
