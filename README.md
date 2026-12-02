@@ -1,9 +1,9 @@
 # Mes projets de formation
 
-Ici, je regroupe ce que j'ai codé pendant ma formation de développeur web à l'IFAPME : les exercices de cours, les sites faits en stage et mes petits projets PHP.
+Ici, je regroupe ce que j'ai codé pendant ma formation de développeur web à l'IFAPME : les exercices de cours, les sites réalisés pour des clients fictifs et mes petits projets PHP.
 Les projets sont rangés du plus abouti au plus simple.
 
-## Sites réalisés en stage
+## Sites pour des clients fictifs (mise en situation IFAPME)
 
 | Projet | Ce que c'est | Technos |
 | --- | --- | --- |
